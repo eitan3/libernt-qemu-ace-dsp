@@ -1,0 +1,28 @@
+246b3da5912 [HOSTTESTS][IWLBE] The fake bus checks the context every callback receives
+
+
+ submodules/host-tests/iwlbe/t_rxhw.c | 54 ++++++++++++++++++++++++++++++------
+ 1 file changed, 45 insertions(+), 9 deletions(-)
+3ef8b114016 [HOSTTESTS][IWLBE] Guard the bus glue: the register callbacks are reached only through the bus
+
+
+ submodules/host-tests/iwlbe/CMakeLists.txt   | 11 +++-
+ submodules/host-tests/iwlbe/bus-glue-test.py | 94 ++++++++++++++++++++++++++++
+ 2 files changed, 104 insertions(+), 1 deletion(-)
+5ae432d68f1 [IWLBE] Give the bus its own peripheral read; the callbacks are the bus's alone
+
+
+ drivers/network/dd/iwlbe/iwlboot.h | 13 ++++++++++++-
+ drivers/network/dd/iwlbe/trans.c   | 15 +++++++++------
+ 2 files changed, 21 insertions(+), 7 deletions(-)
+921294b77ca [IWLBE] Keep the paging image in DRAM until the device stops
+
+
+ drivers/network/dd/iwlbe/iwlbe.h |  1 +
+ drivers/network/dd/iwlbe/trans.c | 21 ++++++++++++++++++++-
+ 2 files changed, 21 insertions(+), 1 deletion(-)
+fa46674deae [IWLBE] Post the receive buffers before the firmware is started
+
+
+ drivers/network/dd/iwlbe/trans.c | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)

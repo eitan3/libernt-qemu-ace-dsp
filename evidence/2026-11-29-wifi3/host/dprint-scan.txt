@@ -1,0 +1,150 @@
+iwlbe.c:316 [IwlHardwareInitialize] '"IWLBE: firmware image not usable 0x%08lx\\n"'
+      ok:%lx <- int
+iwlbe.c:323 [IwlHardwareInitialize] '"IWLBE: hardware start failed 0x%08lx\\n"'
+      ok:%lx <- int
+iwlbe.c:443 [IwlMiniportInitializeEx] '"IWLBE: adapter %s\\n"'
+      ok:%s <- char * (narrow string expected)
+iwlbe.c:447 [IwlMiniportInitializeEx] '"IWLBE: initialization failed 0x%08lx\\n"'
+      ok:%lx <- unsigned int
+mac.c:187 [IwlVifInit] '"IWLBE: station interface ready\\n"'
+      no conversions
+mac.c:284 [IwlVifSetLink] '"IWLBE: transmit queue setup failed 0x%08lx\\n"'
+      ok:%lx <- int
+mac.c:428 [IwlFirmwareScan] '"IWLBE: scan request failed 0x%08lx\\n"'
+      ok:%lx <- int
+mac.c:435 [IwlFirmwareScan] '"IWLBE: scan did not complete 0x%08lx\\n"'
+      ok:%lx <- int
+mac.c:439 [IwlFirmwareScan] '"IWLBE: scan of %lu channels finished, status %u\\n"'
+      ok:%lu <- unsigned int | ok:%u <- int
+mlme.c:316 [IwlDecryptManagement] '"IWLBE: protected management frame failed to decrypt\\n"'
+      no conversions
+mlme.c:540 [IwlMlmeReceive] '"IWLBE: unprotected %s, querying the AP\\n"'
+      ok:%s <- char * (narrow string expected)
+mlme.c:551 [IwlMlmeReceive] '"IWLBE: AP sent %s reason %u\\n"'
+      ok:%s <- char * (narrow string expected) | ok:%u <- int
+mlme.c:579 [IwlMlmeReceive] '"IWLBE: answered SA Query %02x%02x\\n"'
+      ok:%x <- UCHAR | ok:%x <- UCHAR
+mlme.c:887 [IwlScanChannels] '"IWLBE: firmware scan failed 0x%lx\\n"'
+      ok:%lx <- int
+mlme.c:912 [IwlDoScan] '"IWLBE: scan done, %lu networks\\n"'
+      ok:%lu <- unsigned int
+mlme.c:1118 [IwlAuthenticateSae] '"IWLBE: no SAE commit parameters\\n"'
+      no conversions
+mlme.c:1127 [IwlAuthenticateSae] '"IWLBE: SAE authentication succeeded\\n"'
+      no conversions
+mlme.c:1160 [IwlAuthenticateSae] '"IWLBE: SAE authentication failed, status %lu\\n"'
+      ok:%lu <- unsigned int
+mlme.c:1195 [IwlAuthenticate] '"IWLBE: authentication status %u\\n"'
+      ok:%u <- unsigned short
+mlme.c:1201 [IwlAuthenticate] '"IWLBE: no authentication response\\n"'
+      no conversions
+mlme.c:1287 [IwlAssociate] '"IWLBE: association status %u aid %u\\n"'
+      ok:%u <- unsigned short | ok:%u <- unsigned short
+mlme.c:1301 [IwlAssociate] '"IWLBE: association comeback in %lu ms\\n"'
+      ok:%lu <- unsigned int
+mlme.c:1309 [IwlAssociate] '"IWLBE: no association response\\n"'
+      no conversions
+mlme.c:1469 [IwlLeave] '"IWLBE: left %02x:%02x:%02x:%02x:%02x:%02x reason %lx\\n"'
+      ok:%x <- UCHAR | ok:%x <- UCHAR | ok:%x <- UCHAR | ok:%x <- UCHAR | ok:%x <- UCHAR | ok:%x <- UCHAR | ok:%lx <- unsigned int
+mlme.c:1498 [IwlDoConnect] '"IWLBE: desired network not found\\n"'
+      no conversions
+mlme.c:1503 [IwlDoConnect] '"IWLBE: joining %.*s on channel %lu rssi %ld\\n"'
+      ok:%s <- UCHAR * (narrow string expected) | ok:%lu <- unsigned int | ok:%ld <- int
+mlme.c:1546 [IwlDoConnect] '"IWLBE: management frame protection %s\\n"'
+      ok:%s <- char * (narrow string expected)
+oid.c:455 [IwlSetDefaultKey] '"IWLBE: IGTK %lu installed\\n"'
+      ok:%lu <- unsigned int
+oid.c:471 [IwlSetDefaultKey] '"IWLBE: group key %lu installed\\n"'
+      ok:%lu <- unsigned int
+oid.c:520 [IwlSetKeyMappingKey] '"IWLBE: pairwise key installed\\n"'
+      no conversions
+rx.c:207 [IwlHandlePacket] '"IWLBE: firmware reports missed beacons\\n"'
+      no conversions
+rx.c:218 [IwlHandlePacket] '"IWLBE: unhandled notification group %u command 0x%02x length %lu\\n"'
+      ok:%u <- unsigned char | ok:%x <- unsigned char | ok:%lu <- unsigned int
+trans.c:93 [IwlMapResources] '"IWLBE: no register window (length %lu)\\n"'
+      ok:%lu <- unsigned int
+trans.c:103 [IwlMapResources] '"IWLBE: unexpected PCI function (vendor %04x)\\n"'
+      ok:%x <- unsigned short
+trans.c:118 [IwlMapResources] '"IWLBE: NdisMMapIoSpace failed 0x%08lx\\n"'
+      ok:%lx <- unsigned int
+trans.c:126 [IwlMapResources] '"IWLBE: DMA registration failed 0x%08lx\\n"'
+      ok:%lx <- unsigned int
+trans.c:132 [IwlMapResources] '"IWLBE: hw_rev 0x%08lx (mac type 0x%03lx step %lu) rf_id 0x%08lx (type'
+      ok:%lx <- unsigned int | ok:%lx <- unsigned int | ok:%lu <- unsigned int | ok:%lx <- unsigned int | ok:%lx <- unsigned int
+trans.c:188 [IwlGrabNicAccess] '"IWLBE: NIC access timed out, GP_CNTRL 0x%08lx\\n"'
+      ok:%lx <- ULONG
+trans.c:288 [IwlPrepareCardHw] '"IWLBE: the card did not become ready, HW_IF_CONFIG 0x%08lx\\n"'
+      ok:%lx <- ULONG
+trans.c:314 [IwlApmInit] '"IWLBE: MAC clock did not start, GP_CNTRL 0x%08lx\\n"'
+      ok:%lx <- ULONG
+trans.c:344 [IwlStartHardware] '"IWLBE: hardware started, radio switch %s\\n"'
+      ok:%s <- char * (narrow string expected)
+trans.c:618 [IwlBuildContextInfo] '"IWLBE: bad firmware layout (lmac %lu umac %lu paging %lu)\\n"'
+      ok:%lu <- unsigned int | ok:%lu <- unsigned int | ok:%lu <- unsigned int
+trans.c:655 [IwlBuildContextInfo] '"IWLBE: firmware image lmac %lu umac %lu paging %lu sections\\n"'
+      ok:%lu <- unsigned int | ok:%lu <- unsigned int | ok:%lu <- unsigned int
+trans.c:762 [IwlRxHwInit] '"IWLBE: receive engine not programmed, NIC access timed out\\n"'
+      no conversions
+trans.c:776 [IwlRxHwInit] '"IWLBE: rx hw: dma_cfg 0x%08lx active 0x%08lx frbd 0x%016llx urbd 0x%0'
+      ok:%lx <- unsigned int | ok:%lx <- unsigned int | ok:%llx <- unsigned long long | ok:%llx <- unsigned long long | ok:%llx <- unsigned long long | ok:%s <- char * (narrow string expected)
+trans.c:881 [IwlLoadPnvmDram] '"IWLBE: PNVM %lu chunks, %lu bytes\\n"'
+      ok:%lu <- unsigned int | ok:%lu <- unsigned int
+trans.c:1006 [IwlSendCommand] '"IWLBE: command %02x:%02x timed out\\n"'
+      ok:%x <- unsigned char | ok:%x <- unsigned char
+trans.c:1080 [IwlAllocateTxQueue] '"IWLBE: TID %u uses queue %u\\n"'
+      ok:%u <- unsigned char | ok:%u <- unsigned short
+trans.c:1265 [IwlServiceRx] '"IWLBE: invalid receive buffer id %lu\\n"'
+      ok:%lu <- unsigned int
+trans.c:1450 [IwlRegisterInterrupt] '"IWLBE: no interrupt resource, polling only\\n"'
+      no conversions
+trans.c:1473 [IwlRegisterInterrupt] '"IWLBE: MSI registration failed 0x%08lx, trying the line interrupt\\n"'
+      ok:%lx <- unsigned int
+trans.c:1486 [IwlRegisterInterrupt] '"IWLBE: interrupt registration failed 0x%08lx, polling only\\n"'
+      ok:%lx <- unsigned int
+trans.c:1493 [IwlRegisterInterrupt] '"IWLBE: interrupt registered: MSI, %lu message(s)\\n"'
+      ok:%lu <- unsigned int
+trans.c:1498 [IwlRegisterInterrupt] '"IWLBE: interrupt registered: line based\\n"'
+      no conversions
+trans.c:1527 [IwlReportError] '"IWLBE: firmware error, causes 0x%08lx GP_CNTRL 0x%08lx\\n"'
+      ok:%lx <- unsigned int | ok:%lx <- ULONG
+trans.c:1549 [IwlLogBootState] '"IWLBE: boot state (%s): secboot1 0x%08lx secboot2 0x%08lx stage 0x%08'
+      ok:%s <- char * (narrow string expected) | ok:%lx <- ULONG | ok:%lx <- ULONG | ok:%lx <- unsigned int | ok:%lx <- unsigned int | ok:%lx <- unsigned int | ok:%lx <- ULONG | ok:%lx <- ULONG
+trans.c:1599 [IwlWorkerThread] '"IWLBE: load: int 0x%08lx fh 0x%08lx cr_tail %lu gp1 0x%08lx %lu ms\\n"'
+      ok:%lx <- unsigned int | ok:%lx <- unsigned int | ok:%lu <- int | ok:%lx <- ULONG | ok:%lu <- unsigned int
+trans.c:1609 [IwlWorkerThread] '"IWLBE: radio switch %s\\n"'
+      ok:%s <- char * (narrow string expected)
+trans.c:1612 [IwlWorkerThread] '"IWLBE: critical temperature shutdown\\n"'
+      no conversions
+ucode.c:45 [IwlLoadFirmwareFile] '"IWLBE: firmware %ws unavailable 0x%08lx\\n"'
+      ok:%ws <- wchar_t * (wide expected) | ok:%lx <- int
+ucode.c:79 [IwlLoadFirmwareFile] '"IWLBE: firmware file is not a valid image\\n"'
+      no conversions
+ucode.c:92 [IwlLoadFirmwareFile] '"IWLBE: firmware version %lu, %lu sections, IML %lu bytes, PNVM %lu by'
+      ok:%lu <- unsigned int | ok:%lu <- unsigned int | ok:%lu <- unsigned int | ok:%lu <- unsigned int | ok:%lx <- unsigned int
+ucode.c:138 [IwlReadMacAddress] '"IWLBE: no valid MAC address in the device, using a local one\\n"'
+      no conversions
+ucode.c:172 [IwlWaitAlive] '"IWLBE: no ALIVE from firmware (0x%08lx)\\n"'
+      ok:%lx <- int
+ucode.c:180 [IwlWaitAlive] '"IWLBE: firmware reported ALIVE status 0x%04x (%lu bytes)\\n"'
+      ok:%x <- unsigned short | ok:%lu <- unsigned int
+ucode.c:188 [IwlWaitAlive] '"IWLBE: firmware alive, sku %08lx %08lx %08lx\\n"'
+      ok:%lx <- ULONG | ok:%lx <- ULONG | ok:%lx <- ULONG
+ucode.c:221 [IwlLoadPnvm] '"IWLBE: no PNVM section for this SKU and radio\\n"'
+      no conversions
+ucode.c:229 [IwlLoadPnvm] '"IWLBE: PNVM was not accepted 0x%08lx\\n"'
+      ok:%lx <- int
+ucode.c:258 [IwlRunInitSequence] '"IWLBE: no INIT_COMPLETE 0x%08lx\\n"'
+      ok:%lx <- int
+ucode.c:311 [IwlUpdateChannels] '"IWLBE: %lu 2.4 GHz and %lu 5 GHz channels allowed\\n"'
+      ok:%lu <- unsigned int | ok:%lu <- unsigned int
+ucode.c:363 [IwlConfigureFirmware] '"IWLBE: regulatory update failed 0x%08lx, using default channels\\n"'
+      ok:%lx <- int
+ucode.c:389 [IwlBootFirmware] '"IWLBE: firmware bring-up failed 0x%08lx\\n"'
+      ok:%lx <- int
+ucode.c:393 [IwlBootFirmware] '"IWLBE: firmware running\\n"'
+      no conversions
+
+73 DPRINT calls scanned
+BAD 0
+WARN 0

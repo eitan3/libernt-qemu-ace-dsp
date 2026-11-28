@@ -1,0 +1,8 @@
+ok    IwlBusGrabNicAccess (drivers/network/dd/iwlbe/trans.c:747 (GrabNicAccess))
+ok    IwlBusRead32 (drivers/network/dd/iwlbe/trans.c:743 (Read32))
+ok    IwlBusReadPrphCb (drivers/network/dd/iwlbe/trans.c:746 (ReadPrph))
+ok    IwlBusReleaseNicAccess (drivers/network/dd/iwlbe/trans.c:748 (ReleaseNicAccess))
+ok    IwlBusWrite32 (drivers/network/dd/iwlbe/trans.c:742 (Write32))
+ok    IwlBusWrite8 (drivers/network/dd/iwlbe/trans.c:744 (Write8))
+ok    IwlBusWritePrph (drivers/network/dd/iwlbe/trans.c:745 (WritePrph))
+7 bus callbacks are reached only through the bus, 0 direct uses

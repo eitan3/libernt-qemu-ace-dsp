@@ -1,0 +1,7 @@
+capa[0] = 0x9de7037e
+capa[1] = 0xbf7f7aeb
+capa[2] = 0x9b91eedb
+capa[3] = 0x04d7ffbc
+capa[4] = 0x0000001f
+FRAGMENTED_PNVM_IMG (capa 32 = capa[1] bit 0): 1
+LAR? (not needed). capa[0] bit 0..31 = 0x9de7037e

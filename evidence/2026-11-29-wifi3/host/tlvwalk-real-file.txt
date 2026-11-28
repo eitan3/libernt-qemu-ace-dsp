@@ -1,0 +1,30 @@
+file 2079912 bytes
+version 109
+tlvs 277, sections 69 (array holds 194), iml 13944, pnvm 295636
+lmac 29 umac 19 paging 19  (check lmac+umac+2 <= 69: True)
+  lmac: 29 sections, lengths min 48 max 32768, zero-length 0, total 638760
+     first offsets: ['0x200000', '0x663800', '0x663840', '0x900000', '0x0', '0x8000']
+  umac: 19 sections, lengths min 120 max 32768, zero-length 0, total 512640
+     first offsets: ['0x80200000', '0xc0080000', '0xc0088000', '0xd00d0000', '0x80207000', '0x8020f000']
+  paging: 19 sections, lengths min 1656 max 32768, zero-length 0, total 562808
+     first offsets: ['0x0', '0x1000000', '0x1008000', '0x1010000', '0x1018000', '0x1020000']
+  separators at 29 (0xffffcccc) and 49 (0xaaaabbbb)
+PNVM: 16 SKU TLVs
+   sku 00051120 00000000 00000000
+   sku 00061120 00000000 00000000
+   sku 00051121 00000000 00000000
+   sku 00061121 00000000 00000000
+   sku 000a1121 00000000 00000000
+   sku 00061121 00000003 00000000
+   sku 02061120 00000000 00000000
+   sku 02051120 00000000 00000000
+   sku 01051120 00000000 00000000
+   sku 01061120 00000000 00000000
+   sku 01051121 00000000 00000000
+   sku 01061121 00000000 00000000
+   sku 010a1121 00000000 00000000
+   sku 01061121 00000003 00000000
+   sku 03061120 00000000 00000000
+   sku 03051120 00000000 00000000
+   hw_type 0047:0112 match=True
+   section: types {58: 1, 62: 1, 19: 2, 64: 1}, match True, chunks 2 (max 64), zero-length 0, total 29948, max chunk 28292

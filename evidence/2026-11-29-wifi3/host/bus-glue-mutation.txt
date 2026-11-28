@@ -1,0 +1,8 @@
+ok    IwlBusGrabNicAccess (drivers/network/dd/iwlbe/trans.c:747 (GrabNicAccess))
+ok    IwlBusRead32 (drivers/network/dd/iwlbe/trans.c:743 (Read32))
+ok    IwlBusReleaseNicAccess (drivers/network/dd/iwlbe/trans.c:748 (ReleaseNicAccess))
+ok    IwlBusWrite32 (drivers/network/dd/iwlbe/trans.c:742 (Write32))
+ok    IwlBusWrite8 (drivers/network/dd/iwlbe/trans.c:744 (Write8))
+ok    IwlBusWritePrph (drivers/network/dd/iwlbe/trans.c:745 (WritePrph))
+FAIL  drivers/network/dd/iwlbe/trans.c:772: IwlBusReadPrphCb is called or named directly; a bus callback appears only at its definition and at its assignment into the bus (drivers/network/dd/iwlbe/trans.c:746 (ReadPrph))
+6 bus callbacks are reached only through the bus, 1 direct uses
