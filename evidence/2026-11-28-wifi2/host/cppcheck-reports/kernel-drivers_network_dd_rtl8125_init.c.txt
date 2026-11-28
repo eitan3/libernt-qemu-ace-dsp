@@ -1,0 +1,30 @@
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:165:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((unsigned long)(ULONG_PTR) h ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:167:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((long)(LONG_PTR) h ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:173:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((unsigned long)(ULONG_PTR) p ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:175:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((unsigned int)(UINT_PTR) p ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:179:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((long)(LONG_PTR) p ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:181:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((int)(INT_PTR) p ); }
+      ^
+<home>/Projects/LiberNT/output-Clang-amd64-debug/sdk/include/ddk/ntddk.h:6251:32: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+  DriverContext->SiloContext = IO_USE_AMBIENT_SILO;
+                               ^
+<home>/Projects/LiberNT/output-Clang-amd64-debug/sdk/include/ddk/wdm.h:16222:11: warning: Uninitialized variable: Pointer [uninitvar]
+   return Pointer;
+          ^
+<home>/Projects/LiberNT/drivers/network/dd/rtl8125/init.c:600:5: note: Calling function 'memset', 1st argument '&Characteristics' value is <Uninit>
+    NdisZeroMemory(&Characteristics, sizeof(Characteristics));
+    ^
+<home>/Projects/LiberNT/output-Clang-amd64-debug/sdk/include/ddk/wdm.h:16222:11: note: Uninitialized variable: Pointer
+   return Pointer;
+          ^

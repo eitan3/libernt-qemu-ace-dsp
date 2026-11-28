@@ -1,0 +1,5 @@
+2026-11-28T20:27:52Z VM rows started (lib-run pid 2192469, sockets /tmp/qad-vm.2192471, data disk /tmp/wifi2/pouch/rows.img)
+2026-11-28T20:30:17Z console: Win+R, cmd.exe
+2026-11-28T20:31:04Z !! the console did not answer after 1 (no alive-1.txt in 25 s)
+2026-11-28T20:31:04Z !! the console did not answer
+2026-11-28T20:31:06Z VM rows ended: qemu exited rc=0 (none) at 2026-11-28T20:31:06Z; wall 195 s

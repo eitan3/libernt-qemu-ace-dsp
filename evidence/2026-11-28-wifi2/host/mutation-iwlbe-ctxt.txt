@@ -1,0 +1,16 @@
+baseline rc=0: iwlbe ctxt: 4 tests passed
+/tmp/mut-iwlbe.sh: line 34: 2204383 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-ct1  KILLED (rc 134: Assertion `IwlBootGetLe32(Scratch + IWL_PS_CONTROL) == 0x000F0000' failed) the 4 K receive buffer flag is not announced
+/tmp/mut-iwlbe.sh: line 34: 2204403 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-ct2  KILLED (rc 134: Assertion `Get64(Scratch + IWL_PS_DRAM_LMAC + 8 * i) == Lmac[i]' failed) the LMAC sections are listed in the UMAC array
+/tmp/mut-iwlbe.sh: line 34: 2204423 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-ct3  KILLED (rc 134: Assertion `Get16(Scratch + 4) == 431' failed) the scratch size is given in bytes, not dwords
+/tmp/mut-iwlbe.sh: line 34: 2204443 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-ct4  KILLED (rc 134: Assertion `IwlBootGetLe32(Info + IWL_CI2_PRPH_SCRATCH_SIZE) == 1660' failed) the scratch size includes the FSEQ entries
+m-ct5  KILLED (compile)               the command ring size field takes the receive ring's size
+/tmp/mut-iwlbe.sh: line 34: 2204469 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-ct6  KILLED (rc 134: Assertion `Get64(Scratch + IWL_PS_RBD) == 0x0000000123456780ULL' failed) the free ring address is written one field late
+m-ct7  KILLED (compile)               both tail pointers name the same place
+/tmp/mut-iwlbe.sh: line 34: 2204495 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-ct8  KILLED (rc 134: Assertion `Get64(Scratch + IWL_PS_DRAM_LMAC + 8 * i) == Lmac[i]' failed) the UMAC array is declared where the LMAC array is
+mutation check: 8 killed, 0 survivors

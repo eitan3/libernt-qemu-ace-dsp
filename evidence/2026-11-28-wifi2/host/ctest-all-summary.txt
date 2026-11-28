@@ -1,0 +1,6 @@
+	  2 - lntweb.script (Not Run)
+	  3 - iexplore.browser (Not Run)
+	  4 - iexplore.html (Not Run)
+Errors while running CTest
+Output from these tests are in: /tmp/ht-e1a/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.

@@ -1,0 +1,9 @@
+2026-11-28T21:30:00Z VM baseline started (lib-run pid 2202498, sockets /tmp/qad-vm.2202500, data disk /tmp/wifi2/pouch/baseline.img)
+2026-11-28T21:32:32Z console: Win+R, cmd.exe
+2026-11-28T21:32:54Z data disk: drive D: in the guest (1 marker)
+2026-11-28T21:32:54Z the rows type D:
+2026-11-28T21:33:19Z WlanAutoSwitch after about 20 s: WlanAutoSwitch: 12 tests executed (0 marked as todo, 3 failures), 0 skipped. 
+2026-11-28T21:33:19Z WlanAutoSwitch failing lines: autoswitch.c:126: Test failed: No automatic switch to ReactOS-Open after disconnect within 25s (state 0) autoswitch.c:130: Test failed: Reconnected to , expected the stronger ReactOS-Open autoswitch.c:131: Test failed: No connection-complete notification for the automatic switch 
+2026-11-28T21:33:38Z WlanReconnectAfterLostRoam after about 12 s: WlanReconnectAfterLostRoam: 21 tests executed (0 marked as todo, 2 failures), 0 skipped. 
+2026-11-28T21:33:38Z WlanReconnectAfterLostRoam failing lines: recovery.c:349: Test failed: ReactOS-Lost did not connect recovery.c:351: Test failed: Connection completed with reason 0x10001 
+2026-11-28T21:33:49Z VM baseline ended: qemu exited rc=0 (none) at 2026-11-28T21:33:49Z; wall 230 s

@@ -1,0 +1,35 @@
+ Volume in drive : is WIFI2      
+ Volume Serial Number is 51DD-E512
+Directory for ::/
+
+rtl8125  sys    159744 2026-11-28  23:18 
+iwlbe    sys    380928 2026-11-28  23:18 
+NETRTL~1 INF      1458 2026-11-28  23:18  netrtl8125t.inf
+NETIWL~1 INF      1459 2026-11-28  23:18  netiwlbet.inf
+rootdev  exe     91136 2026-11-28  23:18 
+WLANAP~1 EXE    316416 2026-11-28  23:18  wlanapi_apitest.exe
+pouch    tag        38 2026-11-28  23:18 
+drive    txt         4 2026-11-28  21:35 
+WL-WLA~1 TXT       205 2026-11-28  21:35  wl-wlanapi.txt
+DONE-W~1 TXT        15 2026-11-28  21:36  done-wlanapi.txt
+WL-WLA~2 TXT        85 2026-11-28  21:36  wl-WlanAdapterIdentity.txt
+DONE-W~2 TXT        27 2026-11-28  21:37  done-WlanAdapterIdentity.txt
+WL-WLA~3 TXT       363 2026-11-28  21:38  wl-WlanAutoSwitch.txt
+DONE-W~3 TXT        22 2026-11-28  21:40  done-WlanAutoSwitch.txt
+WL-WLA~4 TXT        88 2026-11-28  21:41  wl-WlanConnectionRecovery.txt
+DONE-W~4 TXT        30 2026-11-28  21:41  done-WlanConnectionRecovery.txt
+WL06F8~1 TXT       135 2026-11-28  21:43  wl-WlanIfTableChurn.txt
+DO5598~1 TXT        24 2026-11-28  21:43  done-WlanIfTableChurn.txt
+WL73C7~1 TXT        80 2026-11-28  21:43  wl-WlanIhvControl.txt
+DO1203~1 TXT        22 2026-11-28  21:44  done-WlanIhvControl.txt
+WLE897~1 TXT       183 2026-11-28  21:45  wl-WlanProfileKeyMaterial.txt
+DODC2D~1 TXT        30 2026-11-28  21:45  done-WlanProfileKeyMaterial.txt
+WL930A~1 TXT       222 2026-11-28  21:52  wl-WlanReconnectAfterLostRoam.txt
+DO8070~1 TXT        34 2026-11-28  21:53  done-WlanReconnectAfterLostRoam.txt
+WL99CE~1 TXT       146 2026-11-28  21:54  wl-WlanScanDetachRace.txt
+DO3912~1 TXT        26 2026-11-28  21:55  done-WlanScanDetachRace.txt
+WL137E~1 TXT       181 2026-11-28  21:55  wl-WlanStalledHandshake.txt
+DOEA18~1 TXT        28 2026-11-28  21:58  done-WlanStalledHandshake.txt
+       28 files             953 129 bytes
+                         32 471 040 bytes free
+

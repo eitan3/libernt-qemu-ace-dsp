@@ -1,0 +1,2 @@
+device node registered: ROOT\NET\0001
+driver package installed on ROOT\IWLBETST (reboot not requested)

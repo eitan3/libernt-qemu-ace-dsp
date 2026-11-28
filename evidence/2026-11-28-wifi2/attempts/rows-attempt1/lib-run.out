@@ -1,0 +1,6 @@
+evidence: /tmp/wifi2/ev/rows
+qemu exited rc=0 (none) at 2026-11-28T20:25:25Z; wall 158 s
+--- serial lines of the drivers under test (hdaudbus.sys / intcdsp.sys):
+--- device trace: 0
+0 ace_* lines, 0 ace_unexpected (in /tmp/wifi2/ev/rows/qemu-dbg.log, the -D log), 0
+0 fatal lines in serial.log

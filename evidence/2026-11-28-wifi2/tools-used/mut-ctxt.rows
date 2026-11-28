@@ -1,0 +1,9 @@
+# rows for mut-iwlbe.sh: the boot structure builders (t_ctxt.c)
+m-ct1@iwlboot.h@s/IWL_PS_RB_SIZE_4K [|] IWL_PS_MTR_MODE/IWL_PS_MTR_MODE/@the 4 K receive buffer flag is not announced
+m-ct2@iwlboot.h@s/IWL_PS_DRAM_LMAC + 8 [*] i, Lmac\[i\]/IWL_PS_DRAM_UMAC + 8 * i, Lmac[i]/@the LMAC sections are listed in the UMAC array
+m-ct3@iwlboot.h@s/IWL_PS_VERSION + 4, IWL_PS_SIZE \/ 4)/IWL_PS_VERSION + 4, IWL_PS_SIZE)/@the scratch size is given in bytes, not dwords
+m-ct4@iwlboot.h@s/IWL_CI2_PRPH_SCRATCH_SIZE, IWL_PS_SIZE_COMMON)/IWL_CI2_PRPH_SCRATCH_SIZE, IWL_PS_SIZE)/@the scratch size includes the FSEQ entries
+m-ct5@iwlboot.h@s/IWL_CI2_MTR_SIZE, MtrSize);/IWL_CI2_MTR_SIZE, McrSize);/@the command ring size field takes the receive ring's size
+m-ct6@iwlboot.h@s/IWL_PS_RBD, FreeRing)/IWL_PS_RBD + 8, FreeRing)/@the free ring address is written one field late
+m-ct7@iwlboot.h@s/IWL_CI2_TR_TAIL, TrTail);/IWL_CI2_TR_TAIL, CrTail);/@both tail pointers name the same place
+m-ct8@iwlhw.h@s/define IWL_PS_DRAM_UMAC                (IWL_PS_DRAM)$/define IWL_PS_DRAM_UMAC                (IWL_PS_DRAM + 8 * IWL_CI_DRAM_ENTRIES)/@the UMAC array is declared where the LMAC array is

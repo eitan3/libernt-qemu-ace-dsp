@@ -1,0 +1,11 @@
+Network + Wi-Fi test image - provenance
+  built        2026-11-28 on the build machine (output-Clang-amd64-debug)
+  source       <home>/Projects/LiberNT at cb5a06cdaec (detached) = origin/network_be200_wifi
+               = LiberNT master bb96c5e4abf + 8 commits (7f37a94f528, ed9cd1dcb42, c447a307a80, 862a836bf49, 5d9d8f48c63,
+               87319849f64, abce235be2a, cb5a06cdaec), authored before this round; nothing of it reviewed here
+  build        rebuild_cache rc 0, buildstamp rc 0, liberntiso + liberntvhd + liberntimg; FAILED lines 0, warning/error lines 2
+  in the ISO   iwlbe.sys, netiwlbe.inf (PCI\VEN_8086&DEV_272B), drivers\intel\iwlwifi-gl-c0-fm-c0-c109.ucode,
+               3rdParty\LICENCE.iwlwifi_firmware.txt, rtl8125.sys, netrtl8125.inf, kd_02_10ec.dll (bytes compared above)
+  not done     no VM boot check (the simulator has neither a Realtek NIC nor an Intel Wi-Fi device): the first real
+               boot is the test; no code review and no licence/provenance review of the new driver yet
+  logs         build.log, build-reconfigure.log, build-buildstamp.log, source-state.txt in this folder

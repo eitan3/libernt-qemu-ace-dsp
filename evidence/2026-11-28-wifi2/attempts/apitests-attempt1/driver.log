@@ -1,0 +1,4 @@
+2026-11-28T21:02:00Z VM apitests started (lib-run pid 2198346, sockets /tmp/qad-vm.2198348, data disk /tmp/wifi2/pouch/apitests.img)
+2026-11-28T21:04:26Z console: Win+R, cmd.exe
+2026-11-28T21:04:42Z data disk: drive D: in the guest (1 marker)
+2026-11-28T21:11:47Z wlanapi after about 300 s: 

@@ -1,0 +1,17 @@
+ Volume in drive : is WIFI2      
+ Volume Serial Number is 7D76-5ED5
+Directory for ::/
+
+rtl8125  sys    159744 2026-11-28  23:29 
+iwlbe    sys    380928 2026-11-28  23:29 
+NETRTL~1 INF      1458 2026-11-28  23:29  netrtl8125t.inf
+NETIWL~1 INF      1459 2026-11-28  23:29  netiwlbet.inf
+rootdev  exe     91136 2026-11-28  23:29 
+WLANAP~1 EXE    316416 2026-11-28  23:29  wlanapi_apitest.exe
+pouch    tag        38 2026-11-28  23:29 
+drive    txt         4 2026-11-28  21:43 
+BL-WLA~1 TXT       363 2026-11-28  21:44  bl-WlanAutoSwitch.txt
+BL-WLA~2 TXT       222 2026-11-28  21:45  bl-WlanReconnectAfterLostRoam.txt
+       10 files             951 768 bytes
+                         32 507 904 bytes free
+

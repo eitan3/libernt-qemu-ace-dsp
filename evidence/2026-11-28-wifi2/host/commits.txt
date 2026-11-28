@@ -1,0 +1,8 @@
+832c106a140 [IWLBE] Cite the reference headers of the re-declared definitions
+3363bcc10ed [HOSTTESTS][IWLBE] Call the parsers before asserting their result
+63739ee549a [IWLBE][HOSTTESTS] Golden tests for the boot structures and the firmware parsers
+2b87f207fe2 [IWLBE] Ask for an MSI interrupt and log the mode NDIS connected
+f1e5f0cd568 [IWLBE] Program the receive engine before the firmware starts
+9b4bc0e5bb5 [IWLBE] Log the boot state and read SecBoot through the UMAC offset
+ef050e8c756 [USBASIX] Register with the revision 2 miniport header
+17b4a5e6670 [RTL8125] Register with the revision 2 miniport header

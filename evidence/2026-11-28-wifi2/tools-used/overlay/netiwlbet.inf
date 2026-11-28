@@ -1,0 +1,59 @@
+; WIFI-2 test-only INF (overlay only, never in the branch): a root-enumerated pseudo device
+; bound to the iwlbe service, so the new iwlbe.sys's DriverEntry and Initialize run in a VM
+; with no BE200: registration must succeed and Initialize must stop at the register window.
+[Version]
+Signature   = "$Windows NT$"
+Class       = Net
+ClassGUID   = {4d36e972-e325-11ce-bfc1-08002be10318}
+Provider    = %LiberNT%
+DriverVer   = 11/28/2026,1.0.0.0
+CatalogFile = netiwlbet.cat
+
+[DestinationDirs]
+DefaultDestDir = 12
+
+[Manufacturer]
+%LiberNT% = Test,NTamd64
+
+[Test.NTamd64]
+%Iwl.Desc% = Iwl.ndi, ROOT\IWLBETST
+
+[Iwl.ndi]
+Characteristics = 0x84
+*IfType = 71
+*MediaType = 16
+*PhysicalMediaType = 9
+BusType         = 5
+AddReg          = iwl.reg
+CopyFiles       = iwl.CopyFiles
+
+[iwl.reg]
+HKR, Ndi,               Service,    0, "iwlbe"
+HKR, Ndi\Interfaces,    UpperRange, 0, "ndis5"
+HKR, Ndi\Interfaces,    LowerRange, 0, "nativewifi"
+
+[iwl.CopyFiles]
+iwlbe.sys
+
+[Iwl.ndi.Services]
+AddService = iwlbe, 2, iwl.Service
+
+[iwl.Service]
+DisplayName    = %iwl.ServiceDesc%
+ServiceType    = 1
+StartType      = 3
+ErrorControl   = 1
+ServiceBinary  = %12%\iwlbe.sys
+LoadOrderGroup = NDIS
+
+[SourceDisksNames]
+1 = %Disk%
+
+[SourceDisksFiles]
+iwlbe.sys = 1
+
+[Strings]
+LiberNT         = "LiberNT Team"
+Iwl.Desc        = "WIFI-2 iwlbe registration test device (root enumerated, no hardware)"
+iwl.ServiceDesc = "LiberNT Intel BE200 PCIe WiFi Driver"
+Disk            = "WIFI-2 test disk"

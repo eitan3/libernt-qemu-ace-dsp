@@ -1,0 +1,5 @@
+2026-11-28T21:12:48Z VM apitests started (lib-run pid 2200052, sockets /tmp/qad-vm.2200054, data disk /tmp/wifi2/pouch/apitests.img)
+2026-11-28T21:15:03Z console: Win+R, cmd.exe
+2026-11-28T21:15:19Z data disk: drive E: in the guest (1 marker)
+2026-11-28T21:15:19Z !! the data disk is E, not D:
+2026-11-28T21:15:21Z VM apitests ended: qemu exited rc=0 (none) at 2026-11-28T21:15:21Z; wall 154 s

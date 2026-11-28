@@ -1,0 +1,6 @@
+2026-11-28T20:22:48Z VM rows started (lib-run pid 2191781, sockets /tmp/qad-vm.2191783, data disk /tmp/wifi2/pouch/rows.img)
+2026-11-28T20:23:50Z wizard: tab tab ret, ret, tab tab tab ret sent
+2026-11-28T20:24:24Z console: Win+R, cmd.exe
+2026-11-28T20:25:21Z !! the data disk got no drive letter the console could find (no drive.txt in 40 s)
+2026-11-28T20:25:21Z !! no data disk drive
+2026-11-28T20:25:25Z VM rows ended: qemu exited rc=0 (none) at 2026-11-28T20:25:25Z; wall 158 s

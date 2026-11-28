@@ -1,0 +1,8 @@
+probe (without -D__cdecl=): uninitvar findings at the probe's line 222: 1; lines analysed before cppcheck stopped or finished: 3; cppcheck errors: 0
+/tmp/wifi2/cppcheck-gate/probe/fwparse.c:222:12: warning: Uninitialized variable: Value [uninitvar]
+/tmp/wifi2/cppcheck-gate/probe/fwparse.c:220:9: note: Assuming condition is false
+/tmp/wifi2/cppcheck-gate/probe/fwparse.c:222:12: note: Uninitialized variable: Value
+probe (with -D__cdecl=): uninitvar findings at the probe's line 222: 1; lines analysed before cppcheck stopped or finished: 3; cppcheck errors: 0
+/tmp/wifi2/cppcheck-gate/probe/fwparse.c:222:12: warning: Uninitialized variable: Value [uninitvar]
+/tmp/wifi2/cppcheck-gate/probe/fwparse.c:220:9: note: Assuming condition is false
+/tmp/wifi2/cppcheck-gate/probe/fwparse.c:222:12: note: Uninitialized variable: Value

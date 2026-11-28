@@ -1,0 +1,15 @@
+2026-11-28T21:18:23Z VM apitests started (lib-run pid 2200430, sockets /tmp/qad-vm.2200432, data disk /tmp/wifi2/pouch/apitests.img)
+2026-11-28T21:20:41Z console: Win+R, cmd.exe
+2026-11-28T21:20:57Z data disk: drive F: in the guest (1 marker)
+2026-11-28T21:20:57Z the rows type F:
+2026-11-28T21:21:07Z wlanapi after about 6 s: wlanapi: 42 tests executed (0 marked as todo, 0 failures), 2 skipped. 
+2026-11-28T21:21:25Z WlanAdapterIdentity after about 8 s: dentity: 21 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-28T21:22:10Z WlanAutoSwitch after about 24 s: witch: 12 tests executed (0 marked as todo, 3 failures), 0 skipped. 
+2026-11-28T21:22:34Z WlanConnectionRecovery after about 12 s: ecovery: 25 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-28T21:24:34Z WlanIfTableChurn after about 106 s: hurn: 32 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-28T21:24:53Z WlanIhvControl after about 8 s: ontrol: 19 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-28T21:25:18Z WlanProfileKeyMaterial after about 12 s: aterial: 30 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-28T21:26:08Z WlanReconnectAfterLostRoam after about 10 s: oam: 21 tests executed (0 marked as todo, 2 failures), 0 skipped. 
+2026-11-28T21:27:52Z WlanScanDetachRace after about 90 s: ace: 77 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-28T21:28:11Z WlanStalledHandshake after about 6 s: andshake: 0 tests executed (0 marked as todo, 0 failures), 1 skipped. 
+2026-11-28T21:28:50Z VM apitests ended: qemu exited rc=0 (none) at 2026-11-28T21:28:50Z; wall 628 s

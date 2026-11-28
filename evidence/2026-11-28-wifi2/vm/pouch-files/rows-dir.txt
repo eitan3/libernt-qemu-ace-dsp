@@ -1,0 +1,16 @@
+ Volume in drive D is WIFI2
+ Volume Serial Number is D8F5-2838
+
+ Directory of D:
+
+11/28/2026  10:46 PM           159,744 rtl8125.sys
+11/28/2026  10:46 PM           380,928 iwlbe.sys
+11/28/2026  10:46 PM             1,458 netrtl8125t.inf
+11/28/2026  10:46 PM             1,459 netiwlbet.inf
+11/28/2026  10:46 PM            91,136 rootdev.exe
+11/28/2026  10:46 PM           316,416 wlanapi_apitest.exe
+11/28/2026  10:46 PM                38 pouch.tag
+11/28/2026  08:53 PM                 4 drive.txt
+11/28/2026  08:54 PM                 0 dir.txt
+               9 File(s)        951,183 bytes
+               0 Dir(s)      32,509,952 bytes free

@@ -1,0 +1,19 @@
+baseline rc=0: iwlbe rx hw: 4 tests passed
+/tmp/mut-iwlbe.sh: line 34: 2204203 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-rx1  KILLED (rc 134: Assertion `Log[i].Value == Golden[i].Value' failed) the enable bit never reaches RFH_RXF_DMA_CFG
+/tmp/mut-iwlbe.sh: line 34: 2204223 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-rx2  KILLED (rc 134: Assertion `Log[i].Value == Golden[i].Value' failed) the free ring base is off by one entry
+/tmp/mut-iwlbe.sh: line 34: 2204243 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-rx3  KILLED (rc 134: Assertion `Log[i].Value == Golden[i].Value' failed) queue 0's second flag is dropped from RFH_RXF_RXQ_ACTIVE
+/tmp/mut-iwlbe.sh: line 34: 2204263 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-rx4  KILLED (rc 134: Assertion `Log[i].Address == Golden[i].Address' failed) the status word is posted to queue 1's register
+/tmp/mut-iwlbe.sh: line 34: 2204283 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-rx5  KILLED (rc 134: Assertion `Log[i].Value == Golden[i].Value' failed) the engine is not stopped before its rings are reprogrammed
+/tmp/mut-iwlbe.sh: line 34: 2204303 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-rx6  KILLED (rc 134: Assertion `Log[i].Kind == Golden[i].Kind' failed) the coalescing default is a 32-bit write, clobbering the periodic byte
+/tmp/mut-iwlbe.sh: line 34: 2204323 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-rx7  KILLED (rc 134: Assertion `Log[i].Value == Golden[i].Value' failed) the status word is off by one
+m-rx8  KILLED (compile)               4 K buffers are not announced to the engine
+/tmp/mut-iwlbe.sh: line 34: 2204349 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-rx9  KILLED (rc 134: Assertion `Log[i].Address == Golden[i].Address' failed) the queue active register is off by 8
+mutation check: 9 killed, 0 survivors

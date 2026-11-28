@@ -1,0 +1,23 @@
+ok    drivers/jh7110/jh7110gmac/jh7110gmac.c:2318: Chars: NDIS 6.30, header revision 2
+ok    drivers/network/dd/cyw43455/cyw43455.c:1274: Chars: NDIS 6.30, header revision 2
+ok    drivers/network/dd/dc21x4/dc21x4.c:493: Characteristics: NDIS 6.00, header revision 1
+ok    drivers/network/dd/e1000e/init.c:119: MiniportChars: NDIS 6.20, header revision 2
+ok    drivers/network/dd/iwlbe/iwlbe.c:578: Characteristics: NDIS 6.20, header revision 2
+ok    drivers/network/dd/k1xemac/k1xemac.c:2152: Chars: NDIS 6.30, header revision 2
+ok    drivers/network/dd/ne2000/ne2000/main.c:1125: Miniport: NDIS 6.00, header revision 1
+ok    drivers/network/dd/netkvm/ndis6/ParaNdis6-Driver.c:389: chars: NDIS 6.00, header revision 1
+ok    drivers/network/dd/netvsc/netvsc.c:933: Characteristics: NDIS 6.00, header revision 1
+ok    drivers/network/dd/nvnet/nvnet.c:424: Characteristics: NDIS 6.00, header revision 1
+ok    drivers/network/dd/pcnet/pcnet.c:1786: Characteristics: NDIS 6.00, header revision 1
+ok    drivers/network/dd/rp1gem/rp1gem.c:2885: Chars: NDIS 6.30, header revision 2
+ok    drivers/network/dd/rt2800usb/rt2800usb.c:545: Characteristics: NDIS 6.20, header revision 2
+ok    drivers/network/dd/rtl8139/ndis.c:836: Characteristics: NDIS 6.00, header revision 1
+ok    drivers/network/dd/rtw8852bs/rtw8852bs.c:546: Characteristics: NDIS 6.20, header revision 2
+ok    drivers/network/dd/vmxnet3/vmx3.c:1356: Characteristics: NDIS 6.30, header revision 2
+ok    drivers/network/dd/vwifi/vwifi.c:433: Chars: NDIS 6.20, header revision 2
+ok    drivers/network/tests/ndis6miniport/ndis6miniport.c:272: characteristics: NDIS 6.20, header revision 2
+ok    drivers/usb/smsc95xx/smsc95xx.c:3951: Characteristics: NDIS 6.20, header revision 2
+ok    drivers/usb/usbrndis/usbrndis.c:1291: MiniportChars: NDIS 6.20, header revision 2
+FAIL  drivers/network/dd/rtl8125/init.c:623: Characteristics: NDIS 6.20, header revision 1 -- Header.Revision 1 < revision 2 required for NDIS 6.20; Header.Size names revision 1 < revision 2
+FAIL  drivers/usb/usbasix/usbasix.c:2273: Characteristics: NDIS 6.20, header revision 1 -- Header.Revision 1 < revision 2 required for NDIS 6.20
+20 miniports register with the header revision their NDIS version requires, 2 do not

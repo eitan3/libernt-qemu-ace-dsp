@@ -1,0 +1,11 @@
+submodules/host-tests/iwlbe/t_rxhw.c                               findings in the file: 0, cppcheck errors anywhere: 0
+submodules/host-tests/iwlbe/t_ctxt.c                               findings in the file: 0, cppcheck errors anywhere: 0
+submodules/host-tests/iwlbe/t_fwparse.c                            findings in the file: 7, cppcheck errors anywhere: 0
+<home>/Projects/LiberNT/submodules/host-tests/iwlbe/t_fwparse.c:45:12: warning: Assert statement calls a function which may have desired side effects: 'fread'. [assertWithSideEffect]
+<home>/Projects/LiberNT/submodules/host-tests/iwlbe/t_fwparse.c:69:12: warning: Assert statement calls a function which may have desired side effects: 'IwlParseFirmware'. [assertWithSideEffect]
+<home>/Projects/LiberNT/submodules/host-tests/iwlbe/t_fwparse.c:186:12: warning: Assert statement calls a function which may have desired side effects: 'IwlParseFirmware'. [assertWithSideEffect]
+<home>/Projects/LiberNT/submodules/host-tests/iwlbe/t_fwparse.c:189:12: warning: Assert statement calls a function which may have desired side effects: 'IwlParseFirmware'. [assertWithSideEffect]
+<home>/Projects/LiberNT/submodules/host-tests/iwlbe/t_fwparse.c:201:12: warning: Assert statement calls a function which may have desired side effects: 'IwlParseFirmware'. [assertWithSideEffect]
+<home>/Projects/LiberNT/submodules/host-tests/iwlbe/t_fwparse.c:209:12: warning: Assert statement calls a function which may have desired side effects: 'IwlParseFirmware'. [assertWithSideEffect]
+<home>/Projects/LiberNT/submodules/host-tests/iwlbe/t_fwparse.c:235:12: warning: Assert statement calls a function which may have desired side effects: 'IwlParseFirmware'. [assertWithSideEffect]
+TOTAL findings: 7

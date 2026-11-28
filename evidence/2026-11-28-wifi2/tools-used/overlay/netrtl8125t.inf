@@ -1,0 +1,59 @@
+; WIFI-2 test-only INF (overlay only, never in the branch): a root-enumerated pseudo device
+; bound to the rtl8125 service, so DriverEntry runs in a VM with no Realtek hardware:
+; the registration is what the row proves; Initialize must then fail at the hardware access.
+[Version]
+Signature   = "$Windows NT$"
+Class       = Net
+ClassGUID   = {4d36e972-e325-11ce-bfc1-08002be10318}
+Provider    = %LiberNT%
+DriverVer   = 11/28/2026,1.0.0.0
+CatalogFile = netrtl8125t.cat
+
+[DestinationDirs]
+DefaultDestDir = 12
+
+[Manufacturer]
+%LiberNT% = Test,NTamd64
+
+[Test.NTamd64]
+%Rt.Desc% = Rt.ndi, ROOT\RTL8125TST
+
+[Rt.ndi]
+Characteristics = 0x84
+*IfType = 6
+*MediaType = 0
+*PhysicalMediaType = 14
+BusType         = 5
+AddReg          = Rt.reg
+CopyFiles       = Rt.CopyFiles
+
+[Rt.reg]
+HKR, Ndi,               Service,    0, "rtl8125"
+HKR, Ndi\Interfaces,    UpperRange, 0, "ndis5"
+HKR, Ndi\Interfaces,    LowerRange, 0, "ethernet"
+
+[Rt.CopyFiles]
+rtl8125.sys
+
+[Rt.ndi.Services]
+AddService = rtl8125, 2, Rt.Service
+
+[Rt.Service]
+DisplayName    = %Rt.ServiceDesc%
+ServiceType    = 1
+StartType      = 3
+ErrorControl   = 1
+ServiceBinary  = %12%\rtl8125.sys
+LoadOrderGroup = NDIS
+
+[SourceDisksNames]
+1 = %Disk%
+
+[SourceDisksFiles]
+rtl8125.sys = 1
+
+[Strings]
+LiberNT         = "LiberNT Team"
+Rt.Desc         = "WIFI-2 rtl8125 registration test device (root enumerated, no hardware)"
+Rt.ServiceDesc  = "LiberNT RTL8125/8126 Ethernet miniport"
+Disk            = "WIFI-2 test disk"

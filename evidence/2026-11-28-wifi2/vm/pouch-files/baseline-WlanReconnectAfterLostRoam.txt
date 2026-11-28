@@ -1,0 +1,4 @@
+recovery.c:349: Test failed: ReactOS-Lost did not connect
+recovery.c:351: Test failed: Connection completed with reason 0x10001
+
+WlanReconnectAfterLostRoam: 21 tests executed (0 marked as todo, 2 failures), 0 skipped.

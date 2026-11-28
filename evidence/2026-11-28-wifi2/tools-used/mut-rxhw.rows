@@ -1,0 +1,10 @@
+# rows for mut-iwlbe.sh: the receive engine sequence (t_rxhw.c)
+m-rx1@iwlboot.h@s/RFH_DMA_EN_ENABLE_VAL [|] RFH_RXF_DMA_RB_SIZE_4K/RFH_RXF_DMA_RB_SIZE_4K/@the enable bit never reaches RFH_RXF_DMA_CFG
+m-rx2@iwlboot.h@s/IwlBusWritePrph64(Bus, RFH_Q_FRBDCB_BA_LSB(0), FreeRing);/IwlBusWritePrph64(Bus, RFH_Q_FRBDCB_BA_LSB(0), FreeRing + 16);/@the free ring base is off by one entry
+m-rx3@iwlboot.h@s/RFH_RXF_RXQ_ACTIVE, IWL_BIT(0) [|] IWL_BIT(16))/RFH_RXF_RXQ_ACTIVE, IWL_BIT(0))/@queue 0's second flag is dropped from RFH_RXF_RXQ_ACTIVE
+m-rx4@iwlhw.h@s/define RFH_Q0_URBD_STTS_WPTR_LSB       0xA08200/define RFH_Q0_URBD_STTS_WPTR_LSB       0xA08208/@the status word is posted to queue 1's register
+m-rx5@iwlboot.h@s/Bus->WritePrph(Bus->Context, RFH_RXF_DMA_CFG, 0);/Bus->WritePrph(Bus->Context, RFH_RXF_DMA_CFG, 0x87940000);/@the engine is not stopped before its rings are reprogrammed
+m-rx6@iwlboot.h@s/Bus->Write8(Bus->Context, CSR_INT_COALESCING, IWL_HOST_INT_TIMEOUT_DEF);/Bus->Write32(Bus->Context, CSR_INT_COALESCING, IWL_HOST_INT_TIMEOUT_DEF);/@the coalescing default is a 32-bit write, clobbering the periodic byte
+m-rx7@iwlboot.h@s/IwlBusWritePrph64(Bus, RFH_Q_URBD_STTS_WPTR_LSB(0), StatusWord);/IwlBusWritePrph64(Bus, RFH_Q_URBD_STTS_WPTR_LSB(0), StatusWord + 8);/@the status word is off by one
+m-rx8@iwlboot.h@s/RFH_RXF_DMA_RB_SIZE_4K [|] RFH_RXF_DMA_MIN_RB_4_8 [|]/RFH_RXF_DMA_MIN_RB_4_8 [|]/@4 K buffers are not announced to the engine
+m-rx9@iwlhw.h@s/define RFH_RXF_RXQ_ACTIVE              0xA0980C/define RFH_RXF_RXQ_ACTIVE              0xA09804/@the queue active register is off by 8

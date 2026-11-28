@@ -1,0 +1,2 @@
+device node registered: ROOT\NET\0000
+driver package installed on ROOT\RTL8125TST (reboot not requested)

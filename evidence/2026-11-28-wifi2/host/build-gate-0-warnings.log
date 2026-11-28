@@ -1,0 +1,24 @@
+ninja: Entering directory `<home>/Projects/LiberNT/output-Clang-amd64-debug'
+[0/2] Re-checking globbed directories...
+[0/383] Performing build step for 'host-tools'
+[1/1] Stamping the build with its branch, commit and time
+[2/22] Performing install step for 'host-tools'
+[3/22] Completed 'host-tools'
+[4/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/ucode.c.obj
+[5/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mac.c.obj
+[6/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/iwlbe.c.obj
+[7/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/trans.c.obj
+[8/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/fwparse.c.obj
+[9/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mlme.c.obj
+[10/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/oid.c.obj
+[11/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/rx.c.obj
+[12/22] Building C object drivers/network/dd/rtl8125/CMakeFiles/rtl8125.dir/datapath.c.obj
+[13/22] Building C object drivers/network/dd/rtl8125/CMakeFiles/rtl8125.dir/interrupt.c.obj
+[14/22] Building C object drivers/network/dd/rtl8125/CMakeFiles/rtl8125.dir/hw.c.obj
+[15/22] Building C object drivers/network/dd/rtl8125/CMakeFiles/rtl8125.dir/oid.c.obj
+[16/22] Building C object drivers/network/dd/rtl8125/CMakeFiles/rtl8125.dir/power.c.obj
+[17/22] Building C object drivers/usb/usbasix/CMakeFiles/usbasix.dir/usbasix.c.obj
+[18/22] Linking C shared module drivers/network/dd/iwlbe/iwlbe.sys
+[19/22] Linking C shared module drivers/usb/usbasix/usbasix.sys
+[20/22] Building C object drivers/network/dd/rtl8125/CMakeFiles/rtl8125.dir/init.c.obj
+[21/22] Linking C shared module drivers/network/dd/rtl8125/rtl8125.sys

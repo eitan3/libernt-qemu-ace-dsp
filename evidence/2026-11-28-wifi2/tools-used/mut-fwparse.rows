@@ -1,0 +1,12 @@
+# rows for mut-iwlbe.sh: the firmware image and PNVM parsers (t_fwparse.c); EXTRA carries the image definition
+m-fp1@fwparse.c@s/Length = Length - 4;/Length = Length;/@a section's length counts its offset word
+m-fp2@fwparse.c@s/Fw->Version = IwlReadLe32(Data + 72);/Fw->Version = IwlReadLe32(Data + 68);/@the version is read from the wrong header word
+m-fp3@fwparse.c@s/Offset += (Length + 3) [&] ~3UL;/Offset += Length;/@TLVs are not padded to 4 bytes
+m-fp4@fwparse.c@s/if (Length > Fw->FileLength - Offset)/if (Length > Fw->FileLength - Offset + 1000000)/@a TLV running past the file is accepted
+m-fp5@fwparse.c@s/if (!Fw->SectionCount [|][|] !Fw->Iml)/if (!Fw->SectionCount)/@an image without an IML is accepted
+m-fp6@fwparse.c@s/(IwlReadLe32(Data + Offset) >> 16) == RfType/(IwlReadLe32(Data + Offset) >> 8) == RfType/@the radio type is read from the wrong half of the HW type
+m-fp7@fwparse.c@s/== SkuId\[2\])/== SkuId[2] || 1)/@only two SKU words are compared
+m-fp8@fwparse.c@s/Chunks\[Count\].Data = Data + Offset + 8;/Chunks[Count].Data = Data + Offset + 4;/@a memory descriptor's chunk keeps its size word
+m-fp9@iwlhw.h@s/define IWL_UCODE_TLV_START             88/define IWL_UCODE_TLV_START             84/@the TLVs start four bytes early
+m-fp10@fwparse.c@s/|| IwlReadLe32(Data + Offset) == IWL_PNVM_SKIP_SECTION/|| 0/@a skipped chunk is loaded
+m-fp11@fwparse.c@s/if (Index < RTL_NUMBER_OF(Fw->Capabilities))/if (Index < RTL_NUMBER_OF(Fw->Capabilities) + 100)/@a capability index past the array is stored out of bounds

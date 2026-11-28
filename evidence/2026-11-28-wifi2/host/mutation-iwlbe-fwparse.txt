@@ -1,0 +1,23 @@
+baseline rc=0: iwlbe fwparse: 4 tests passed
+/tmp/mut-iwlbe.sh: line 34: 2204529 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp1  KILLED (rc 134: Assertion `Fw.Sections[0].Offset == 0x00200000 && Fw.Sections[0].Length == 1656' failed) a section's length counts its offset word
+/tmp/mut-iwlbe.sh: line 34: 2204549 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp2  KILLED (rc 134: Assertion `Fw.Version == 109' failed) the version is read from the wrong header word
+/tmp/mut-iwlbe.sh: line 34: 2204569 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp3  KILLED (rc 134: Assertion `Status == STATUS_SUCCESS' failed) TLVs are not padded to 4 bytes
+/tmp/mut-iwlbe.sh: line 34: 2204589 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp4  KILLED (rc 134: Assertion `Status == STATUS_INVALID_IMAGE_FORMAT' failed) a TLV running past the file is accepted
+/tmp/mut-iwlbe.sh: line 34: 2204609 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp5  KILLED (rc 134: Assertion `Status == STATUS_INVALID_IMAGE_FORMAT' failed) an image without an IML is accepted
+/tmp/mut-iwlbe.sh: line 34: 2204629 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp6  KILLED (rc 134: Assertion `Count == 2' failed) the radio type is read from the wrong half of the HW type
+m-fp7  KILLED (compile)               only two SKU words are compared
+/tmp/mut-iwlbe.sh: line 34: 2204655 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp8  KILLED (rc 134: Assertion `memcmp(Chunks[0].Data, "CHUNK001", 8) == 0' failed) a memory descriptor's chunk keeps its size word
+/tmp/mut-iwlbe.sh: line 34: 2204675 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp9  KILLED (rc 134: Assertion `Status == STATUS_SUCCESS' failed) the TLVs start four bytes early
+/tmp/mut-iwlbe.sh: line 34: 2204695 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp10 KILLED (rc 134: Assertion `Count == 1' failed) a skipped chunk is loaded
+/tmp/mut-iwlbe.sh: line 34: 2204715 Aborted                    (core dumped) "$OUT/test" > "$OUT/$name.run.txt" 2>&1
+m-fp11 KILLED (rc 134: Assertion `Fw.Version == 109' failed) a capability index past the array is stored out of bounds
+mutation check: 11 killed, 0 survivors

@@ -1,0 +1,9 @@
+2026-11-28T20:31:53Z VM rows started (lib-run pid 2192992, sockets /tmp/qad-vm.2192994, data disk /tmp/wifi2/pouch/rows.img)
+2026-11-28T20:34:36Z console: Win+R, cmd.exe
+2026-11-28T20:34:53Z data disk: drive D: in the guest (1 marker)
+2026-11-28T20:35:06Z %POUCHDRV%\rootdev.exe ROOT\RTL8125TST %POUCHDRV%\netrtl8125t.inf: output after about 3 s: The system cannot find the path specified.  
+2026-11-28T20:36:36Z -- not seen in 90 s (after line 131): RTL8125: registered with NDIS
+2026-11-28T20:37:36Z -- not seen in 60 s (after line 131): RTL8125: (no register|unexpected|initialization failed|register window)
+2026-11-28T20:37:56Z %POUCHDRV%\rootdev.exe ROOT\IWLBETST %POUCHDRV%\netiwlbet.inf: output after about 3 s: The system cannot find the path specified.  
+2026-11-28T20:39:27Z -- not seen in 90 s (after line 133): IWLBE: (no register window|unexpected PCI|initialization failed)
+2026-11-28T20:39:40Z typed: wlanapi_apitest.exe

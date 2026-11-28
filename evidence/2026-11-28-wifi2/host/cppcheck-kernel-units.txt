@@ -1,0 +1,6 @@
+drivers/network/dd/iwlbe/trans.c                                   findings in the file: 0, cppcheck errors anywhere: 0
+drivers/network/dd/iwlbe/ucode.c                                   findings in the file: 0, cppcheck errors anywhere: 0
+drivers/network/dd/iwlbe/fwparse.c                                 findings in the file: 0, cppcheck errors anywhere: 0
+drivers/network/dd/rtl8125/init.c                                  findings in the file: 0, cppcheck errors anywhere: 0
+drivers/usb/usbasix/usbasix.c                                      findings in the file: 0, cppcheck errors anywhere: 0
+TOTAL findings: 0
