@@ -1,0 +1,14 @@
+ Volume in drive C is LiberNT
+ Volume Serial Number is 8A9A-347F
+
+ Directory of C:\Windows\system32
+
+11/29/2026  06:43 AM           100,352 wlansvc.exe
+               1 File(s)        100,352 bytes
+               0 Dir(s)
+
+ Directory of C:\Windows\system32\drivers
+
+11/29/2026  06:43 AM           274,432 vwifi.sys
+               1 File(s)        274,432 bytes
+               0 Dir(s)  84,771,930,112 bytes free

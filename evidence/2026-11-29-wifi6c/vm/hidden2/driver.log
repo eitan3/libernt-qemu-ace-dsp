@@ -1,0 +1,11 @@
+2026-11-29T05:03:42Z VM hidden2 started (lib-run pid 2330695, sockets /tmp/qad-vm.2330697, data disk /tmp/wifi6c/pouch/hidden2.img)
+2026-11-29T05:05:59Z console: Win+R, cmd.exe
+2026-11-29T05:06:15Z data disk: drive D: in the guest (1 marker)
+2026-11-29T05:07:20Z net stop wlansvc: output after about 60 s: 
+2026-11-29T05:07:32Z copy /y D:\wlansvc.exe %SystemRoot%\system32\wlansvc.exe: output after about 3 s: 	1 file(s) copied 
+2026-11-29T05:07:51Z copy /y D:\vwifi.sys %SystemRoot%\system32\drivers\vwifi.sys && copy /y D:\nwifi.sys %SystemRoot%\system32\drivers\nwifi.sys: output after about 3 s: Access is denied.  
+2026-11-29T05:08:57Z net start wlansvc: output after about 60 s: 
+2026-11-29T05:09:18Z dir %SystemRoot%\system32\wlansvc.exe %SystemRoot%\system32\drivers\vwifi.sys: output after about 3 s:  Volume in drive C is LiberNT  Volume Serial Number is 8A9A-347F   Directory of C:\Windows\system32  11/29/2026  07:03 AM           100,352 wlansvc.exe                1 File(s)        100,352 bytes                0 Dir(s)   Directory of C:\Windows\system32\drivers  11/29/2026  07:03 AM           274,432 vwifi.sys                1 File(s)        274,432 bytes                0 Dir(s)  84,771,930,112 bytes free 
+2026-11-29T05:09:36Z WlanHiddenNetwork after about 12 s: WlanHiddenNetwork: 27 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T05:09:49Z WlanIhvControl after about 8 s: WlanIhvControl: 19 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T05:09:56Z VM hidden2 ended: qemu exited rc=0 (none) at 2026-11-29T05:09:56Z; wall 375 s

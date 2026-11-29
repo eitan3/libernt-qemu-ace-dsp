@@ -1,0 +1,4 @@
+== build-c1-vwifi: 5 compile steps, 1 link steps, warnings 0, errors 0
+== build-c2-svc: 9 compile steps, 1 link steps, warnings 0, errors 0
+== build-apitest: 12 compile steps, 1 link step, warnings 0, errors 0
+== ctest -R "iwlbe\.|ndis\.|wlansvc\.": 15/15 (ctest-c2.txt; wlansvc.match new); at b79de223c5b: 14/14 (ctest-c1.txt)

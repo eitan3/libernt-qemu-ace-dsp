@@ -1,0 +1,12 @@
+[ 1414.675393] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 1415.284770] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 1416.081647] (\drivers\network\dd\vwifi\oid.c:1022) VWIFI: IHV command: hidden BSS 'HiddenNet' on the air
+[ 1416.862899] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 1416.862899] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
+[ 1418.191028] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 1418.191028] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
+[ 1419.503532] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (probing for 'HiddenNet')
+[ 1419.503532] (\drivers\network\dd\vwifi\engine.c:801) VWIFI: scan: hidden BSS 02:11:22:33:44:bb answers the directed probe, its SSID IE stays empty in the list
+[ 1421.769163] (\drivers\network\dd\vwifi\engine.c:330) VWIFI: directed probe for 'HiddenNet' -> hidden BSS 02:11:22:33:44:bb answers
+[ 1421.769163] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 1422.382290] (\drivers\network\dd\vwifi\oid.c:1022) VWIFI: IHV command: hidden BSS 'HiddenNet' off the air

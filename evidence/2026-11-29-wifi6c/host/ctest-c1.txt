@@ -1,0 +1,6 @@
+      Start 18: iwlbe.bus_glue
+14/14 Test #18: iwlbe.bus_glue ...................   Passed    0.06 sec
+
+100% tests passed out of 14
+
+Total Test time (real) =   0.78 sec

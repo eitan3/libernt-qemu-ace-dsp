@@ -1,0 +1,4 @@
+hidden.c:217: Test failed: Still connected after WlanDisconnect (state 0)
+hidden.c:227: Test failed: The hidden BSS is still in the list after it went off the air
+
+WlanHiddenNetwork: 29 tests executed (0 marked as todo, 2 failures), 0 skipped.

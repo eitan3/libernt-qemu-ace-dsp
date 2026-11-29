@@ -1,0 +1,4 @@
+789bbcfd412 [WLANAPI_APITEST] Two rows of WlanHiddenNetwork corrected after the VM run: a disconnected interface has no current connection to query, and a BSS t
+9f9b5529145 [WLANAPI_APITEST] WlanHiddenNetwork: the hidden BSS put on the air by the IHV vendor command, a nonBroadcast profile by name and password, the scan 
+945f62b7e4f [WLANSVC] The service reads SSIDConfig/nonBroadcast and matches a hidden BSS (an empty SSID) to such a profile when the scan that produced the cache
+b79de223c5b [VWIFI][WLANAPI_APITEST] The fixture presents a hidden network: a seventh BSS whose beacons carry an empty SSID IE and which answers only a probe re

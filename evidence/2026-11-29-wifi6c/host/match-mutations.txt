@@ -1,0 +1,14 @@
+| mutant | change | verdict |
+|---|---|---|
+| m1 | a hidden BSS matches without nonBroadcast |
+| m1 | rc=1 hidden BSS, profile without nonBroadcast | killed |
+| m2 | a hidden BSS matches whatever the scan probed for |
+| m2 | rc=139  | killed |
+| m3 | the scan name is compared by length only |
+| m3 | rc=1 hidden BSS, scan directed at another name of the same length | killed |
+| m4 | a visible BSS is compared by length only |
+| m4 | rc=1 visible BSS of another name of the same length | killed |
+| m5 | the scan name may be longer (the length check dropped) |
+| m5 | rc=1 hidden BSS, scan directed at a longer name it is a prefix of | killed |
+--- the unmutated header:
+t_match.c: 10 rows, 0 failures

@@ -1,0 +1,5 @@
+15/15 Test #19: wlansvc.match ....................   Passed    0.00 sec
+
+100% tests passed out of 15
+
+Total Test time (real) =   0.79 sec

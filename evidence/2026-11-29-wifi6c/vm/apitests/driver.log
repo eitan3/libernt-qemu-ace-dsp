@@ -1,0 +1,25 @@
+2026-11-29T04:44:07Z VM apitests started (lib-run pid 2326533, sockets /tmp/qad-vm.2326535, data disk /tmp/wifi6c/pouch/apitests.img)
+2026-11-29T04:46:59Z console: Win+R, cmd.exe
+2026-11-29T04:47:16Z data disk: drive D: in the guest (1 marker)
+2026-11-29T04:47:16Z the rows type D:
+2026-11-29T04:47:23Z echo %SystemRoot%: output after about 3 s: C:\Windows  
+2026-11-29T04:47:42Z dir %SystemRoot%\system32\wlansvc.exe %SystemRoot%\system32\drivers\vwifi.sys %SystemRoot%\system32\drivers\nwifi.sys: output after about 3 s:  Volume in drive C is LiberNT  Volume Serial Number is 8A9A-347F   Directory of C:\Windows\system32  11/29/2026  02:44 AM            98,816 wlansvc.exe                1 File(s)         98,816 bytes                0 Dir(s)   Directory of C:\Windows\system32\drivers   Directory of C:\Windows\system32\drivers  11/29/2026  02:44 AM           266,240 vwifi.sys 11/29/2026  02:44 AM           376,832 nwifi.sys                2 File(s)        643,072 bytes                0 Dir(s)  84,771,938,304 bytes free 
+2026-11-29T04:49:19Z net stop wlansvc: output after about 60 s: 
+2026-11-29T04:49:31Z copy /y D:\wlansvc.exe %SystemRoot%\system32\wlansvc.exe: output after about 3 s: 	1 file(s) copied 
+2026-11-29T04:51:08Z copy /y D:\vwifi.sys %SystemRoot%\system32\drivers\vwifi.sys && copy /y D:\nwifi.sys %SystemRoot%\system32\drivers\nwifi.sys && copy /y D:\iwlbe.sys %SystemRoot%\system32\drivers\iwlbe.sys: output after about 60 s: 
+2026-11-29T04:52:25Z net start wlansvc: output after about 60 s: 
+2026-11-29T04:52:40Z dir %SystemRoot%\system32\wlansvc.exe %SystemRoot%\system32\drivers\vwifi.sys: output after about 3 s:  Volume in drive C is LiberNT  Volume Serial Number is 8A9A-347F   Directory of C:\Windows\system32  11/29/2026  06:43 AM           100,352 wlansvc.exe                1 File(s)        100,352 bytes                0 Dir(s)   Directory of C:\Windows\system32\drivers  11/29/2026  06:43 AM           274,432 vwifi.sys                1 File(s)        274,432 bytes                0 Dir(s)  84,771,930,112 bytes free 
+2026-11-29T04:52:46Z ver: output after about 3 s:  Microsoft Windows [Version 10.0.26100.1] 
+2026-11-29T04:53:07Z WlanHiddenNetwork after about 16 s: WlanHiddenNetwork: 29 tests executed (0 marked as todo, 2 failures), 0 skipped. 
+2026-11-29T04:54:08Z WlanNoReconnectAfterManualDisconnect after about 20 s: WlanNoReconnectAfterManualDisconnect: 12 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T04:54:36Z WlanIhvControl after about 10 s: WlanIhvControl: 19 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T04:55:03Z WlanAutoSwitch after about 12 s: WlanAutoSwitch: 12 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T04:55:36Z WlanProfileKeyMaterial after about 14 s: WlanProfileKeyMaterial: 30 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T04:55:59Z wlanapi after about 6 s: wlanapi: 42 tests executed (0 marked as todo, 0 failures), 2 skipped. 
+2026-11-29T04:56:19Z WlanLinkQuality after about 10 s: WlanLinkQuality: 18 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T04:56:47Z WlanReconnectAfterLostRoam after about 14 s: WlanReconnectAfterLostRoam: 21 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T04:57:13Z WlanConnectionRecovery after about 12 s: WlanConnectionRecovery: 25 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T04:57:57Z WlanAdapterIdentity after about 8 s: WlanAdapterIdentity: 21 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T05:00:22Z WlanIfTableChurn after about 130 s: WlanIfTableChurn: 32 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T05:02:13Z WlanScanDetachRace after about 96 s: WlanScanDetachRace: 77 tests executed (0 marked as todo, 0 failures), 0 skipped. 
+2026-11-29T05:02:32Z VM apitests ended: qemu exited rc=0 (none) at 2026-11-29T05:02:32Z; wall 1106 s

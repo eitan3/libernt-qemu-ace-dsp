@@ -1,0 +1,83 @@
+== the hidden BSS: the IHV command, the scans (broadcast and directed), the probe answer, the connect
+[ 3047.530254] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3048.045880] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3048.311506] (\drivers\network\dd\vwifi\oid.c:1022) VWIFI: IHV command: hidden BSS 'HiddenNet' on the air
+[ 3049.092758] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3049.092758] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
+[ 3050.420887] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3050.420887] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
+[ 3051.999016] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (probing for 'HiddenNet')
+[ 3051.999016] (\drivers\network\dd\vwifi\engine.c:801) VWIFI: scan: hidden BSS 02:11:22:33:44:bb answers the directed probe, its SSID IE stays empty in the list
+[ 3054.514648] (\drivers\network\dd\vwifi\engine.c:330) VWIFI: directed probe for 'HiddenNet' -> hidden BSS 02:11:22:33:44:bb answers
+[ 3054.514648] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 3055.895653] (\drivers\network\dd\vwifi\oid.c:1022) VWIFI: IHV command: hidden BSS 'HiddenNet' off the air
+[ 3055.911278] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3056.419654] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3478.624515] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3479.140141] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3479.202641] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 3479.655768] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3480.807021] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3480.869521] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 3495.744938] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 3496.198064] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3595.506020] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3711.525654] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3711.666279] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 3712.978533] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3713.041033] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 3870.451940] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3871.311317] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3873.030072] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 3874.405076] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 3875.358203] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 4078.125667] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 4078.453793] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 4152.842533] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 4153.264409] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 4153.358159] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 4154.342537] (\drivers\network\dd\vwifi\engine.c:858) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 4154.795663] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+[ 4217.340617] (\drivers\network\dd\vwifi\engine.c:786) VWIFI: scan complete -> SCAN_CONFIRM (broadcast '')
+
+== the OID sequence around the hidden connect (SCAN_REQUEST / DESIRED / CONNECT / DISCONNECT)
+[ 3047.014377] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3047.530254] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3048.577132] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3049.905260] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3051.483390] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3054.452148] (\drivers\network\dd\vwifi\oid.c:614) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 3055.333151] (\drivers\network\dd\vwifi\oid.c:648) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 3055.395651] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3055.911278] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3478.108888] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3478.624515] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3479.140141] (\drivers\network\dd\vwifi\oid.c:614) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 3479.140141] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3480.228895] (\drivers\network\dd\vwifi\oid.c:648) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 3480.291395] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3480.807021] (\drivers\network\dd\vwifi\oid.c:614) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 3495.619938] (\drivers\network\dd\vwifi\oid.c:648) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 3495.682438] (\drivers\network\dd\vwifi\oid.c:614) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 3495.682438] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3496.463690] (\drivers\network\dd\vwifi\oid.c:648) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 3496.588691] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3594.990394] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3711.010027] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3711.603779] (\drivers\network\dd\vwifi\oid.c:614) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 3712.400656] (\drivers\network\dd\vwifi\oid.c:648) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 3712.463156] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3712.978533] (\drivers\network\dd\vwifi\oid.c:614) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 3869.936313] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3870.795691] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3872.967572] (\drivers\network\dd\vwifi\oid.c:614) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 3873.358198] (\drivers\network\dd\vwifi\oid.c:638) VWIFI: OID_DOT11_DISCONNECT_REQUEST while not connected
+[ 3873.889449] (\drivers\network\dd\vwifi\oid.c:638) VWIFI: OID_DOT11_DISCONNECT_REQUEST while not connected
+[ 3873.889449] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 3873.889449] (\drivers\network\dd\vwifi\oid.c:638) VWIFI: OID_DOT11_DISCONNECT_REQUEST while not connected
+[ 3875.295703] (\drivers\network\dd\vwifi\oid.c:614) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 3876.179081] (\drivers\network\dd\vwifi\oid.c:648) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 3876.241581] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 4077.610041] (\drivers\network\dd\vwifi\oid.c:589) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 4078.375668] (\drivers\network\dd\vwifi\oid.c:614) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 4078.719419] (\drivers\network\dd\vwifi\oid.c:648) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
