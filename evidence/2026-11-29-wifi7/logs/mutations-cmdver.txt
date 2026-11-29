@@ -1,0 +1,8 @@
+m1   s/#define IWL_FW_CMD_VERSION_ENTRY_SIZE    4/#define rc=134  368 TestCmdVersionsOfTheImage Assertion `Fw.CmdVersionCount == 244' fa
+m2   s/Entry = IwlFindCmdVersion(Fw, Group ? Group : IWL_ rc=134  371 TestCmdVersionsOfTheImage Assertion `IwlFirmwareCmdVer(&Fw, IWL_GR
+m3   s/Index + IWL_FW_CMD_VERSION_ENTRY_SIZE <= Length \& rc=134  450 TestCmdVersionRules Assertion `Fw.CmdVersionCount == 2' failed.
+m4   s/Entry->NotificationVersion = Data\[Offset + Index  rc=134  394 TestCmdVersionsOfTheImage Assertion `IwlFirmwareNotifVer(&Fw, IWL_
+m5   s/if (Version != IWL_FW_CMD_VER_UNKNOWN \&\& Version rc=134  459 TestCmdVersionRules Assertion `IwlMccRespHeader(&Fw) == IWL_MCC_RE
+m6   s/Fw->CmdVersionCount < IWL_FW_CMD_VERSION_MAX;/Fw-> rc=134  500 TestCmdVersionRules Assertion `Fw.CmdVersionCount == IWL_FW_CMD_VE
+m7   s/Entry->Group = Data\[Offset + Index + 1\];/Entry-> rc=134  371 TestCmdVersionsOfTheImage Assertion `IwlFirmwareCmdVer(&Fw, IWL_GR
+mutants killed: 7, survived or unchanged: 0

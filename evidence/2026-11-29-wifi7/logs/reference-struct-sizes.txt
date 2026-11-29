@@ -1,0 +1,324 @@
+== cmd header
+sizeof iwl_cmd_header                           =   4
+  iwl_cmd_header                       cmd                                              @  0 (size 1)
+  iwl_cmd_header                       group_id                                         @  1 (size 1)
+  iwl_cmd_header                       sequence                                         @  2 (size 2)
+sizeof iwl_cmd_header_wide                      =   8
+  iwl_cmd_header_wide                  cmd                                              @  0 (size 1)
+  iwl_cmd_header_wide                  group_id                                         @  1 (size 1)
+  iwl_cmd_header_wide                  sequence                                         @  2 (size 2)
+  iwl_cmd_header_wide                  length                                           @  4 (size 2)
+  iwl_cmd_header_wide                  reserved                                         @  6 (size 1)
+  iwl_cmd_header_wide                  version                                          @  7 (size 1)
+sizeof iwl_cmd_response                         =   4
+  iwl_cmd_response                     status                                           @  0 (size 4)
+sizeof iwl_fw_cmd_version                       =   4
+  iwl_fw_cmd_version                   cmd                                              @  0 (size 1)
+  iwl_fw_cmd_version                   group                                            @  1 (size 1)
+  iwl_fw_cmd_version                   cmd_ver                                          @  2 (size 1)
+  iwl_fw_cmd_version                   notif_ver                                        @  3 (size 1)
+IWL_FW_CMD_VER_UNKNOWN=99 IWL_UCODE_TLV_CMD_VERSIONS=48
+== alive (v8)
+sizeof iwl_alive_ntf                            = 152
+  iwl_alive_ntf                        status                                           @  0 (size 2)
+  iwl_alive_ntf                        flags                                            @  2 (size 2)
+  iwl_alive_ntf                        lmac_data                                        @  4 (size 96)
+  iwl_alive_ntf                        lmac_data[1]                                     @ 52 (size 48)
+  iwl_alive_ntf                        umac_data                                        @100 (size 16)
+  iwl_alive_ntf                        sku_id                                           @116 (size 12)
+  iwl_alive_ntf                        sku_id.data                                      @116 (size 12)
+  iwl_alive_ntf                        imr                                              @128 (size 16)
+  iwl_alive_ntf                        platform_id                                      @144 (size 8)
+sizeof iwl_lmac_alive                           =  48
+  iwl_lmac_alive                       ucode_major                                      @  0 (size 4)
+  iwl_lmac_alive                       ucode_minor                                      @  4 (size 4)
+  iwl_lmac_alive                       ver_subtype                                      @  8 (size 1)
+  iwl_lmac_alive                       ver_type                                         @  9 (size 1)
+  iwl_lmac_alive                       mac                                              @ 10 (size 1)
+  iwl_lmac_alive                       opt                                              @ 11 (size 1)
+  iwl_lmac_alive                       timestamp                                        @ 12 (size 4)
+  iwl_lmac_alive                       dbg_ptrs                                         @ 16 (size 32)
+  iwl_lmac_alive                       dbg_ptrs.error_event_table_ptr                   @ 16 (size 4)
+  iwl_lmac_alive                       dbg_ptrs.scd_base_ptr                            @ 36 (size 4)
+sizeof iwl_umac_alive                           =  16
+  iwl_umac_alive                       umac_major                                       @  0 (size 4)
+  iwl_umac_alive                       umac_minor                                       @  4 (size 4)
+  iwl_umac_alive                       dbg_ptrs.error_info_addr                         @  8 (size 4)
+  iwl_umac_alive                       dbg_ptrs.dbg_print_buff_addr                     @ 12 (size 4)
+== init extended cfg / phy cfg / soc / bt / tx ant
+sizeof iwl_init_extended_cfg_cmd                =   4
+  iwl_init_extended_cfg_cmd            init_flags                                       @  0 (size 4)
+sizeof iwl_phy_cfg_cmd_v3                       =  28
+  iwl_phy_cfg_cmd_v3                   phy_cfg                                          @  0 (size 4)
+  iwl_phy_cfg_cmd_v3                   calib_control                                    @  4 (size 8)
+  iwl_phy_cfg_cmd_v3                   calib_control.flow_trigger                       @  4 (size 4)
+  iwl_phy_cfg_cmd_v3                   calib_control.event_trigger                      @  8 (size 4)
+  iwl_phy_cfg_cmd_v3                   phy_specific_cfg                                 @ 12 (size 16)
+  iwl_phy_cfg_cmd_v3                   phy_specific_cfg.filter_cfg_chains               @ 12 (size 16)
+sizeof iwl_phy_cfg_cmd_v1                       =  12
+sizeof iwl_soc_configuration_cmd                =   8
+  iwl_soc_configuration_cmd            flags                                            @  0 (size 4)
+  iwl_soc_configuration_cmd            latency                                          @  4 (size 4)
+sizeof iwl_bt_coex_cmd                          =   8
+  iwl_bt_coex_cmd                      mode                                             @  0 (size 4)
+  iwl_bt_coex_cmd                      enabled_modules                                  @  4 (size 4)
+sizeof iwl_tx_ant_cfg_cmd                       =   4
+  iwl_tx_ant_cfg_cmd                   valid                                            @  0 (size 4)
+== power table
+sizeof iwl_device_power_cmd                     =   4
+  iwl_device_power_cmd                 flags                                            @  0 (size 2)
+  iwl_device_power_cmd                 reserved                                         @  2 (size 2)
+sizeof iwl_powertable_cmd                       =  40
+== scan config
+sizeof iwl_scan_config                          =  12
+  iwl_scan_config                      enable_cam_mode                                  @  0 (size 1)
+  iwl_scan_config                      enable_promiscouos_mode                          @  1 (size 1)
+  iwl_scan_config                      bcast_sta_id                                     @  2 (size 1)
+  iwl_scan_config                      reserved                                         @  3 (size 1)
+  iwl_scan_config                      tx_chains                                        @  4 (size 4)
+  iwl_scan_config                      rx_chains                                        @  8 (size 4)
+== nvm / mcc
+sizeof iwl_nvm_access_complete_cmd              =   4
+sizeof iwl_nvm_access_cmd                       =   8
+  iwl_nvm_access_cmd                   op_code                                          @  0 (size 1)
+  iwl_nvm_access_cmd                   target                                           @  1 (size 1)
+  iwl_nvm_access_cmd                   type                                             @  2 (size 2)
+  iwl_nvm_access_cmd                   offset                                           @  4 (size 2)
+  iwl_nvm_access_cmd                   length                                           @  6 (size 2)
+sizeof iwl_nvm_access_resp                      =   8
+  iwl_nvm_access_resp                  offset                                           @  0 (size 2)
+  iwl_nvm_access_resp                  length                                           @  2 (size 2)
+  iwl_nvm_access_resp                  type                                             @  4 (size 2)
+  iwl_nvm_access_resp                  status                                           @  6 (size 2)
+sizeof iwl_mcc_update_cmd                       =  28
+  iwl_mcc_update_cmd                   mcc                                              @  0 (size 2)
+  iwl_mcc_update_cmd                   source_id                                        @  2 (size 1)
+  iwl_mcc_update_cmd                   reserved                                         @  3 (size 1)
+  iwl_mcc_update_cmd                   key                                              @  4 (size 4)
+  iwl_mcc_update_cmd                   reserved2                                        @  8 (size 20)
+sizeof iwl_mcc_update_resp_v8                   =  24
+  iwl_mcc_update_resp_v8               status                                           @  0 (size 4)
+  iwl_mcc_update_resp_v8               mcc                                              @  4 (size 2)
+  iwl_mcc_update_resp_v8               padding                                          @  6 (size 2)
+  iwl_mcc_update_resp_v8               cap                                              @  8 (size 4)
+  iwl_mcc_update_resp_v8               time                                             @ 12 (size 2)
+  iwl_mcc_update_resp_v8               geo_info                                         @ 14 (size 2)
+  iwl_mcc_update_resp_v8               source_id                                        @ 16 (size 1)
+  iwl_mcc_update_resp_v8               reserved                                         @ 17 (size 3)
+  iwl_mcc_update_resp_v8               n_channels                                       @ 20 (size 4)
+sizeof iwl_pnvm_init_complete_ntfy              =   4
+== mac conf
+sizeof iwl_mac_config_cmd                       =  56
+  iwl_mac_config_cmd                   id_and_color                                     @  0 (size 4)
+  iwl_mac_config_cmd                   action                                           @  4 (size 4)
+  iwl_mac_config_cmd                   mac_type                                         @  8 (size 4)
+  iwl_mac_config_cmd                   local_mld_addr                                   @ 12 (size 6)
+  iwl_mac_config_cmd                   reserved_for_local_mld_addr                      @ 18 (size 2)
+  iwl_mac_config_cmd                   filter_flags                                     @ 20 (size 4)
+  iwl_mac_config_cmd                   wifi_gen                                         @ 24 (size 8)
+  iwl_mac_config_cmd                   nic_not_ack_enabled                              @ 32 (size 4)
+  iwl_mac_config_cmd                   client                                           @ 36 (size 16)
+  iwl_mac_config_cmd                   client.is_assoc                                  @ 36 (size 1)
+  iwl_mac_config_cmd                   client.assoc_id                                  @ 40 (size 2)
+  iwl_mac_config_cmd                   client.ctwin                                     @ 48 (size 4)
+sizeof iwl_mac_client_data                      =  16
+sizeof iwl_mac_wifi_gen_support                 =   8
+sizeof iwl_mac_wifi_gen_support_v2              =   8
+sizeof iwl_link_config_cmd                      = 208
+  iwl_link_config_cmd                  action                                           @  0 (size 4)
+  iwl_link_config_cmd                  link_id                                          @  4 (size 4)
+  iwl_link_config_cmd                  mac_id                                           @  8 (size 4)
+  iwl_link_config_cmd                  phy_id                                           @ 12 (size 4)
+  iwl_link_config_cmd                  local_link_addr                                  @ 16 (size 6)
+  iwl_link_config_cmd                  modify_mask                                      @ 24 (size 4)
+  iwl_link_config_cmd                  active                                           @ 28 (size 4)
+  iwl_link_config_cmd                  cck_rates                                        @ 36 (size 4)
+  iwl_link_config_cmd                  ofdm_rates                                       @ 40 (size 4)
+  iwl_link_config_cmd                  cck_short_preamble                               @ 44 (size 4)
+  iwl_link_config_cmd                  short_slot                                       @ 48 (size 4)
+  iwl_link_config_cmd                  protection_flags                                 @ 52 (size 4)
+  iwl_link_config_cmd                  qos_flags                                        @ 56 (size 4)
+  iwl_link_config_cmd                  ac                                               @ 60 (size 40)
+  iwl_link_config_cmd                  ac[1]                                            @ 68 (size 8)
+  iwl_link_config_cmd                  ac[4]                                            @ 92 (size 8)
+  iwl_link_config_cmd                  htc_trig_based_pkt_ext                           @100 (size 1)
+  iwl_link_config_cmd                  trig_based_txf                                   @104 (size 32)
+  iwl_link_config_cmd                  bi                                               @136 (size 4)
+  iwl_link_config_cmd                  dtim_interval                                    @140 (size 4)
+  iwl_link_config_cmd                  puncture_mask                                    @144 (size 2)
+  iwl_link_config_cmd                  frame_time_rts_th                                @146 (size 2)
+  iwl_link_config_cmd                  flags                                            @148 (size 4)
+  iwl_link_config_cmd                  flags_mask                                       @152 (size 4)
+  iwl_link_config_cmd                  max_bssid_indicator                              @155 (size 1)
+  iwl_link_config_cmd                  ref_bssid_addr                                   @156 (size 6)
+  iwl_link_config_cmd                  bssid_index                                      @164 (size 1)
+  iwl_link_config_cmd                  bss_color                                        @165 (size 1)
+  iwl_link_config_cmd                  spec_link_id                                     @166 (size 1)
+  iwl_link_config_cmd                  ibss_bssid_addr                                  @168 (size 6)
+  iwl_link_config_cmd                  npca_params                                      @176 (size 8)
+  iwl_link_config_cmd                  prio_edca_params                                 @184 (size 8)
+  iwl_link_config_cmd                  reserved3                                        @192 (size 16)
+sizeof iwl_ac_qos                               =   8
+sizeof iwl_he_backoff_conf                      =   8
+sizeof iwl_he_pkt_ext_v2                        =  20
+sizeof iwl_sta_cfg_cmd                          = 112
+  iwl_sta_cfg_cmd                      sta_id                                           @  0 (size 4)
+  iwl_sta_cfg_cmd                      link_mask                                        @  4 (size 4)
+  iwl_sta_cfg_cmd                      peer_mld_address                                 @  8 (size 6)
+  iwl_sta_cfg_cmd                      peer_link_address                                @ 16 (size 6)
+  iwl_sta_cfg_cmd                      station_type                                     @ 24 (size 4)
+  iwl_sta_cfg_cmd                      assoc_id                                         @ 28 (size 4)
+  iwl_sta_cfg_cmd                      beamform_flags                                   @ 32 (size 4)
+  iwl_sta_cfg_cmd                      mfp                                              @ 36 (size 4)
+  iwl_sta_cfg_cmd                      mimo                                             @ 40 (size 4)
+  iwl_sta_cfg_cmd                      mimo_protection                                  @ 44 (size 4)
+  iwl_sta_cfg_cmd                      ack_enabled                                      @ 48 (size 4)
+  iwl_sta_cfg_cmd                      tx_ampdu_spacing                                 @ 56 (size 4)
+  iwl_sta_cfg_cmd                      tx_ampdu_max_size                                @ 60 (size 4)
+  iwl_sta_cfg_cmd                      sp_length                                        @ 64 (size 4)
+  iwl_sta_cfg_cmd                      uapsd_acs                                        @ 68 (size 4)
+  iwl_sta_cfg_cmd                      pkt_ext                                          @ 72 (size 20)
+  iwl_sta_cfg_cmd                      htc_flags                                        @ 92 (size 4)
+sizeof iwl_remove_sta_cmd                       =   4
+  iwl_remove_sta_cmd                   sta_id                                           @  0 (size 4)
+sizeof iwl_missed_beacons_notif                 =  20
+  iwl_missed_beacons_notif             link_id                                          @  0 (size 4)
+  iwl_missed_beacons_notif             consec_missed_beacons_since_last_rx              @  4 (size 4)
+  iwl_missed_beacons_notif             consec_missed_beacons                            @  8 (size 4)
+  iwl_missed_beacons_notif             other_link_id                                    @ 12 (size 4)
+  iwl_missed_beacons_notif             consec_missed_beacons_other_link                 @ 16 (size 4)
+== session protection
+sizeof iwl_session_prot_cmd                     =  24
+  iwl_session_prot_cmd                 id_and_color                                     @  0 (size 4)
+  iwl_session_prot_cmd                 action                                           @  4 (size 4)
+  iwl_session_prot_cmd                 conf_id                                          @  8 (size 4)
+  iwl_session_prot_cmd                 duration_tu                                      @ 12 (size 4)
+  iwl_session_prot_cmd                 repetition_count                                 @ 16 (size 4)
+  iwl_session_prot_cmd                 interval                                         @ 20 (size 4)
+sizeof iwl_session_prot_notif                   =  16
+  iwl_session_prot_notif               mac_link_id                                      @  0 (size 4)
+  iwl_session_prot_notif               status                                           @  4 (size 4)
+  iwl_session_prot_notif               start                                            @  8 (size 4)
+  iwl_session_prot_notif               conf_id                                          @ 12 (size 4)
+== phy context
+sizeof iwl_fw_channel_info                      =   8
+sizeof iwl_fw_channel_info_v1                   =   4
+sizeof iwl_phy_context_cmd                      =  32
+  iwl_phy_context_cmd                  id_and_color                                     @  0 (size 4)
+  iwl_phy_context_cmd                  action                                           @  4 (size 4)
+  iwl_phy_context_cmd                  ci                                               @  8 (size 8)
+  iwl_phy_context_cmd                  ci.band                                          @ 12 (size 1)
+  iwl_phy_context_cmd                  ci.channel                                       @  8 (size 4)
+  iwl_phy_context_cmd                  ci.ctrl_pos                                      @ 14 (size 1)
+  iwl_phy_context_cmd                  ci.reserved                                      @ 15 (size 1)
+  iwl_phy_context_cmd                  lmac_id                                          @ 16 (size 4)
+  iwl_phy_context_cmd                  ci.width                                         @ 13 (size 1)
+  iwl_phy_context_cmd                  lmac_id                                          @ 16 (size 4)
+  iwl_phy_context_cmd                  rxchain_info                                     @ 20 (size 4)
+  iwl_phy_context_cmd                  sbb_bandwidth                                    @ 20 (size 1)
+  iwl_phy_context_cmd                  dsp_cfg_flags                                    @ 24 (size 4)
+  iwl_phy_context_cmd                  secondary_ctrl_chnl_loc                          @ 28 (size 1)
+  iwl_phy_context_cmd                  reserved                                         @ 29 (size 3)
+== scd queue
+sizeof iwl_scd_queue_cfg_cmd                    =  36
+  iwl_scd_queue_cfg_cmd                operation                                        @  0 (size 4)
+  iwl_scd_queue_cfg_cmd                u                                                @  4 (size 32)
+  iwl_scd_queue_cfg_cmd                u.add.sta_mask                                   @  4 (size 4)
+  iwl_scd_queue_cfg_cmd                u.add.tid                                        @  8 (size 1)
+  iwl_scd_queue_cfg_cmd                u.add.flags                                      @ 12 (size 4)
+  iwl_scd_queue_cfg_cmd                u.add.cb_size                                    @ 16 (size 4)
+  iwl_scd_queue_cfg_cmd                u.add.bc_dram_addr                               @ 20 (size 8)
+  iwl_scd_queue_cfg_cmd                u.add.tfdq_dram_addr                             @ 28 (size 8)
+  iwl_scd_queue_cfg_cmd                u.remove.sta_mask                                @  4 (size 4)
+  iwl_scd_queue_cfg_cmd                u.remove.tid                                     @  8 (size 4)
+== tx / rx
+sizeof iwl_tx_cmd                               =  28
+  iwl_tx_cmd                           len                                              @  0 (size 2)
+  iwl_tx_cmd                           flags                                            @  2 (size 2)
+  iwl_tx_cmd                           offload_assist                                   @  4 (size 4)
+  iwl_tx_cmd                           dram_info                                        @  8 (size 8)
+  iwl_tx_cmd                           rate_n_flags                                     @ 16 (size 4)
+  iwl_tx_cmd                           driver_timestamp                                 @ 20 (size 4)
+  iwl_tx_cmd                           reserved                                         @ 24 (size 4)
+sizeof iwl_rx_mpdu_desc                         =  64
+  iwl_rx_mpdu_desc                     mpdu_len                                         @  0 (size 2)
+  iwl_rx_mpdu_desc                     mac_flags1                                       @  2 (size 1)
+  iwl_rx_mpdu_desc                     mac_flags2                                       @  3 (size 1)
+  iwl_rx_mpdu_desc                     amsdu_info                                       @  4 (size 1)
+  iwl_rx_mpdu_desc                     phy_info                                         @  5 (size 2)
+  iwl_rx_mpdu_desc                     mac_phy_band                                     @  7 (size 1)
+  iwl_rx_mpdu_desc                     status                                           @ 12 (size 4)
+  iwl_rx_mpdu_desc                     reorder_data                                     @ 16 (size 4)
+  iwl_rx_mpdu_desc                     v3                                               @ 20 (size 44)
+sizeof iwl_rx_mpdu_desc_v3                      =  44
+== scan req / notifs
+sizeof iwl_umac_scan_complete                   =  16
+  iwl_umac_scan_complete               uid                                              @  0 (size 4)
+  iwl_umac_scan_complete               last_schedule                                    @  4 (size 1)
+  iwl_umac_scan_complete               last_iter                                        @  5 (size 1)
+  iwl_umac_scan_complete               status                                           @  6 (size 1)
+  iwl_umac_scan_complete               ebs_status                                       @  7 (size 1)
+sizeof iwl_umac_scan_iter_complete_notif        = 924
+  iwl_umac_scan_iter_complete_notif    uid                                              @  0 (size 4)
+  iwl_umac_scan_iter_complete_notif    scanned_channels                                 @  4 (size 1)
+  iwl_umac_scan_iter_complete_notif    status                                           @  5 (size 1)
+  iwl_umac_scan_iter_complete_notif    last_channel                                     @  7 (size 1)
+sizeof iwl_scan_req_umac                        =  52
+sizeof iwl_scan_req_umac_v12                    = 1956
+sizeof iwl_scan_req_umac_v17                    = 1940
+sizeof iwl_scan_req_umac_v18                    = 1948
+sizeof iwl_scan_general_params_v11              =  36
+  iwl_scan_general_params_v11          flags                                            @  0 (size 2)
+  iwl_scan_general_params_v11          reserved                                         @  2 (size 1)
+  iwl_scan_general_params_v11          scan_start_mac_or_link_id                        @  3 (size 1)
+  iwl_scan_general_params_v11          active_dwell                                     @  4 (size 2)
+  iwl_scan_general_params_v11          adwell_default_2g                                @  6 (size 1)
+  iwl_scan_general_params_v11          adwell_default_5g                                @  7 (size 1)
+  iwl_scan_general_params_v11          adwell_default_social_chn                        @  8 (size 1)
+  iwl_scan_general_params_v11          flags2                                           @  9 (size 1)
+  iwl_scan_general_params_v11          adwell_max_budget                                @ 10 (size 2)
+  iwl_scan_general_params_v11          max_out_of_time                                  @ 12 (size 8)
+  iwl_scan_general_params_v11          suspend_time                                     @ 20 (size 8)
+  iwl_scan_general_params_v11          scan_priority                                    @ 28 (size 4)
+  iwl_scan_general_params_v11          passive_dwell                                    @ 32 (size 2)
+  iwl_scan_general_params_v11          num_of_fragments                                 @ 34 (size 2)
+sizeof iwl_scan_channel_params_v8               = 548
+  iwl_scan_channel_params_v8           flags                                            @  0 (size 1)
+  iwl_scan_channel_params_v8           count                                            @  1 (size 1)
+  iwl_scan_channel_params_v8           n_aps_override                                   @  2 (size 2)
+  iwl_scan_channel_params_v8           channel_config                                   @  4 (size 544)
+sizeof iwl_scan_channel_cfg_umac                =   8
+SCAN_MAX_NUM_CHANS_V3=67 SCAN_MAX_NUM_CHANS_V4=68 IWL_MAX_SCHED_SCAN_PLANS=2 AC_NUM=4 MAX_HE_SUPP_NSS=2 MAX_CHANNEL_BW_INDX_API_D_VER_2=5 SCAN_SHORT_SSID_MAX_SIZE=8 SCAN_BSSID_MAX_SIZE=16 PROBE_OPTION_MAX=20
+sizeof iwl_scan_periodic_parms_v1               =  12
+  iwl_scan_periodic_parms_v1           schedule                                         @  0 (size 8)
+  iwl_scan_periodic_parms_v1           delay                                            @  8 (size 2)
+sizeof iwl_scan_umac_schedule                   =   4
+sizeof iwl_scan_probe_params_v4                 = 1344
+sizeof iwl_scan_probe_req                       = 532
+  iwl_scan_probe_params_v4             preq                                             @  0 (size 532)
+  iwl_scan_probe_params_v4             preq.mac_header                                  @  0 (size 4)
+  iwl_scan_probe_params_v4             preq.band_data                                   @  4 (size 12)
+  iwl_scan_probe_params_v4             preq.common_data                                 @ 16 (size 4)
+  iwl_scan_probe_params_v4             preq.buf                                         @ 20 (size 512)
+  iwl_scan_probe_params_v4             short_ssid_num                                   @532 (size 1)
+  iwl_scan_probe_params_v4             bssid_num                                        @533 (size 1)
+  iwl_scan_probe_params_v4             direct_scan                                      @536 (size 680)
+  iwl_scan_probe_params_v4             short_ssid                                       @1216 (size 32)
+  iwl_scan_probe_params_v4             bssid_array                                      @1248 (size 96)
+sizeof iwl_scan_probe_segment                   =   4
+sizeof iwl_ssid_ie                              =  34
+sizeof iwl_scan_req_params_v18                  = 1940
+  iwl_scan_req_umac_v18                scan_params                                      @  8 (size 1940)
+  iwl_scan_req_umac_v18                scan_params.general_params                       @  8 (size 36)
+  iwl_scan_req_umac_v18                scan_params.channel_params                       @ 44 (size 548)
+  iwl_scan_req_umac_v18                scan_params.periodic_params                      @592 (size 12)
+  iwl_scan_req_umac_v18                scan_params.probe_params                         @604 (size 1344)
+  iwl_scan_req_umac_v18                scan_params.probe_params.preq.buf                @624 (size 512)
+== commands.h ids
+groups: LEGACY=0 LONG=1 SYSTEM=2 MAC_CONF=3 DATA_PATH=5 SCAN=6 BT_COEX=9 REGULATORY_AND_NVM=12 DEBUG=15
+legacy: UCODE_ALIVE_NTFY=0x1 INIT_COMPLETE_NOTIF=0x4 PHY_CONTEXT_CMD=0x8 SCAN_COMPLETE_UMAC=0xf TX_CMD=0x1c PHY_CONFIGURATION_CMD=0x6a POWER_TABLE_CMD=0x77 TX_ANT_CONFIGURATION_CMD=0x98 BT_CONFIG=0x9b SCAN_ITERATION_COMPLETE_UMAC=0xb5 REPLY_RX_MPDU_CMD=0xc1 MCC_UPDATE_CMD=0xc8 ADD_STA_KEY=0x17 REMOVE_STA_KEY=0x19
+long: SCAN_CFG_CMD=0xc SCAN_REQ_UMAC=0xd NVM_ACCESS_CMD=0x88
+system: SOC_CONFIGURATION_CMD=0x1 INIT_EXTENDED_CFG_CMD=0x3
+mac_conf: SESSION_PROTECTION_CMD=0x5 MAC_CONFIG_CMD=0x8 LINK_CONFIG_CMD=0x9 STA_CONFIG_CMD=0xa STA_REMOVE_CMD=0xc MISSED_BEACONS_NOTIF=0xf6 SESSION_PROTECTION_NOTIF=0xfb
+data_path: SCD_QUEUE_CONFIG_CMD=0x17 SCD_QUEUE_CONFIG =0x1d
+regulatory: NVM_ACCESS_COMPLETE=0x0 PNVM_INIT_COMPLETE_NTFY=0xfe
