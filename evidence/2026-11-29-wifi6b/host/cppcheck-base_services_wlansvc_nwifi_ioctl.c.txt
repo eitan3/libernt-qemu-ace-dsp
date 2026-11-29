@@ -1,0 +1,81 @@
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:165:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((unsigned long)(ULONG_PTR) h ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:167:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((long)(LONG_PTR) h ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:173:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((unsigned long)(ULONG_PTR) p ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:175:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((unsigned int)(UINT_PTR) p ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:179:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((long)(LONG_PTR) p ); }
+      ^
+<home>/Projects/LiberNT/sdk/include/psdk/basetsd.h:181:7: portability: Returning an address value in a function with integer return type is not portable. [CastAddressToIntegerAtReturn]
+    { return((int)(INT_PTR) p ); }
+      ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:23:36: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+static HANDLE NwifiControlHandle = INVALID_HANDLE_VALUE;
+                                   ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:27:35: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+static HANDLE NwifiNotifyHandle = INVALID_HANDLE_VALUE;
+                                  ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:47:31: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (NwifiControlHandle == INVALID_HANDLE_VALUE)
+                              ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:71:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:113:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:157:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:187:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:243:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:258:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:277:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:296:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:331:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:371:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:395:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:698:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev == INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:709:29: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+        NwifiNotifyHandle = INVALID_HANDLE_VALUE;
+                            ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:724:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev != INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:731:17: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (hDev != INVALID_HANDLE_VALUE)
+                ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:734:29: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+        NwifiNotifyHandle = INVALID_HANDLE_VALUE;
+                            ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:742:31: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+    if (NwifiControlHandle != INVALID_HANDLE_VALUE)
+                              ^
+<home>/Projects/LiberNT/base/services/wlansvc/nwifi_ioctl.c:745:30: portability: Casting non-zero decimal integer literal to pointer. [intToPointerCast]
+        NwifiControlHandle = INVALID_HANDLE_VALUE;
+                             ^

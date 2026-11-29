@@ -1,0 +1,12 @@
+ninja: Entering directory `<home>/Projects/LiberNT/output-Clang-amd64-debug'
+[0/2] Re-checking globbed directories...
+[0/365] Performing build step for 'host-tools'
+[1/1] Stamping the build with its branch, commit and time
+[2/10] Performing install step for 'host-tools'
+[3/10] Completed 'host-tools'
+[4/10] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/engine.c.obj
+[5/10] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/vwifi.c.obj
+[6/10] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/rxtx.c.obj
+[7/10] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/auth.c.obj
+[8/10] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/oid.c.obj
+[9/10] Linking C shared module drivers/network/dd/vwifi/vwifi.sys

@@ -1,0 +1,21 @@
+ninja: Entering directory `<home>/Projects/LiberNT/output-Clang-amd64-debug'
+[0/2] Re-checking globbed directories...
+[0/374] Performing build step for 'host-tools'
+[1/1] Stamping the build with its branch, commit and time
+[2/19] Performing install step for 'host-tools'
+[3/19] Completed 'host-tools'
+[4/19] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/fwparse.c.obj
+[5/19] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/iwlbe.c.obj
+[6/19] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mac.c.obj
+[7/19] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/trans.c.obj
+[8/19] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/rx.c.obj
+[9/19] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mlme.c.obj
+[10/19] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/ucode.c.obj
+[11/19] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/oid.c.obj
+[12/19] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/engine.c.obj
+[13/19] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/rxtx.c.obj
+[14/19] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/vwifi.c.obj
+[15/19] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/auth.c.obj
+[16/19] Linking C shared module drivers/network/dd/iwlbe/iwlbe.sys
+[17/19] Building C object drivers/network/dd/vwifi/CMakeFiles/vwifi.dir/oid.c.obj
+[18/19] Linking C shared module drivers/network/dd/vwifi/vwifi.sys

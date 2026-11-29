@@ -1,0 +1,16 @@
+ninja: Entering directory `<home>/Projects/LiberNT/output-Clang-amd64-debug'
+[0/2] Re-checking globbed directories...
+[0/413] Performing build step for 'host-tools'
+[1/1] Stamping the build with its branch, commit and time
+[2/14] Performing install step for 'host-tools'
+[3/14] Completed 'host-tools'
+[4/14] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/wlansvc.c.obj
+[5/14] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/core.c.obj
+[6/14] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/profile.c.obj
+[7/14] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/connect.c.obj
+[8/14] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/rpcserver.c.obj
+[9/14] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/scan.c.obj
+[10/14] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/notify.c.obj
+[11/14] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/nwifi_ioctl.c.obj
+[12/14] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/ifdesc.c.obj
+[13/14] Linking C executable base/services/wlansvc/wlansvc.exe

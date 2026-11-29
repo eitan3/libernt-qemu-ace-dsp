@@ -1,0 +1,27 @@
+== run 1 (03:37-03:51 UTC): the lines the README cites (WlanAutoSwitch 2166-2167, WlanReconnectAfterLostRoam 2227-2228, WlanConnectionRecovery 2341-2342)
+[ 2166.332467] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2166.394967] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2166.933594] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 2166.996094] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2167.498471] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2167.560971] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2227.041157] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2227.103657] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2228.119285] (\drivers\network\dd\vwifi\engine.c:825) VWIFI: AP dropped the station -> roam, every attempt fails
+[ 2228.119285] (\drivers\network\nwifi\msm.c:1358) NWIFI: roaming started
+[ 2228.119285] (\drivers\network\nwifi\msm.c:1379) NWIFI: roaming completed 0x0000000C
+[ 2228.119285] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2228.119285] (\drivers\network\dd\vwifi\oid.c:612) VWIFI: OID_DOT11_DISCONNECT_REQUEST while not connected
+[ 2228.119285] (\drivers\network\dd\vwifi\oid.c:1003) VWIFI: OID_DOT11_RESET_REQUEST (method) -> INIT
+[ 2228.119285] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2228.181785] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2228.963037] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 2341.008509] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2341.305385] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2341.367885] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2342.383513] (\drivers\network\dd\vwifi\engine.c:847) VWIFI: AP dropped the station -> roam, first attempt fails
+[ 2342.383513] (\drivers\network\nwifi\msm.c:1358) NWIFI: roaming started
+[ 2342.383513] (\drivers\network\nwifi\msm.c:1379) NWIFI: roaming completed 0x00000000
+[ 2342.914765] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 2342.977265] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2342.977265] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association

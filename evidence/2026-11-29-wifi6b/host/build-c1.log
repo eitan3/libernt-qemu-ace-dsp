@@ -1,0 +1,25 @@
+ninja: Entering directory `<home>/Projects/LiberNT/output-Clang-amd64-debug'
+[0/2] Re-checking globbed directories...
+[0/436] Performing build step for 'host-tools'
+[1/1] Stamping the build with its branch, commit and time
+[2/23] Performing install step for 'host-tools'
+[3/23] Completed 'host-tools'
+[4/23] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/core.c.obj
+[5/23] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/scan.c.obj
+[6/23] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/rpcserver.c.obj
+[7/23] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/profile.c.obj
+[8/23] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/wlansvc.c.obj
+[9/23] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/connect.c.obj
+[10/23] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/nwifi_ioctl.c.obj
+[11/23] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/ifdesc.c.obj
+[12/23] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/iwlbe.c.obj
+[13/23] Building C object base/services/wlansvc/CMakeFiles/wlansvc.dir/notify.c.obj
+[14/23] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/ucode.c.obj
+[15/23] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mac.c.obj
+[16/23] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/trans.c.obj
+[17/23] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/fwparse.c.obj
+[18/23] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/rx.c.obj
+[19/23] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/oid.c.obj
+[20/23] Linking C executable base/services/wlansvc/wlansvc.exe
+[21/23] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mlme.c.obj
+[22/23] Linking C shared module drivers/network/dd/iwlbe/iwlbe.sys

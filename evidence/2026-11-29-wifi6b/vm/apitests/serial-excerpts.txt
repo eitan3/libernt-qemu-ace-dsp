@@ -1,0 +1,98 @@
+== the scan after a manual disconnect and after a lost roam (WlanAutoSwitch, WlanReconnectAfterLostRoam)
+[ 2392.693615] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2440.079258] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2455.302426] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2455.818052] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2456.465055] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 2456.527555] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2457.030932] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2542.783211] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2543.298837] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2543.626963] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2544.705091] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2544.722716] (\drivers\network\dd\vwifi\oid.c:612) VWIFI: OID_DOT11_DISCONNECT_REQUEST while not connected
+[ 2544.723716] (\drivers\network\dd\vwifi\oid.c:1003) VWIFI: OID_DOT11_RESET_REQUEST (method) -> INIT
+[ 2544.723716] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2545.206718] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 2545.257718] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2601.103640] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2601.759892] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2602.119268] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 2602.306768] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2659.713319] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2660.228946] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2660.541447] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2662.150826] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 2662.213326] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2662.275826] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2662.603952] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 2662.728953] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2726.177649] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2736.068253] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2743.677601] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2747.880689] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2752.056903] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2756.259991] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2760.445205] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2764.973794] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2769.458133] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2779.046237] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2783.218075] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2787.389913] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+
+== the time between a connect and the roam (the fixture's one second)
+[ 2440.594885] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2455.818052] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2455.880553] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2457.030932] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2457.093432] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2543.298837] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2543.689463] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2543.814464] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2544.705091] (\drivers\network\dd\vwifi\engine.c:825) VWIFI: AP dropped the station -> roam, every attempt fails
+[ 2544.705091] (\drivers\network\nwifi\msm.c:1358) NWIFI: roaming started
+[ 2544.705091] (\drivers\network\nwifi\msm.c:1379) NWIFI: roaming completed 0x0000000C
+[ 2544.774716] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2545.206718] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2601.619266] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2601.838017] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2660.228946] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2660.603947] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2660.744572] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2661.619575] (\drivers\network\dd\vwifi\engine.c:847) VWIFI: AP dropped the station -> roam, first attempt fails
+[ 2661.619575] (\drivers\network\nwifi\msm.c:1358) NWIFI: roaming started
+[ 2661.619575] (\drivers\network\nwifi\msm.c:1379) NWIFI: roaming completed 0x00000000
+[ 2662.338327] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2662.728953] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2663.242329] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2726.693275] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2736.583880] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2744.193228] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2748.396316] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2752.572529] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2756.775618] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2760.958207] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2765.489421] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2769.973760] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2779.561863] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2783.733701] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2787.905539] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2883.086574] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2883.602200] (\drivers\network\dd\vwifi\engine.c:729) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2884.883454] (\drivers\network\dd\vwifi\engine.c:777) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2885.211579] (\drivers\network\nwifi\msm.c:1318) NWIFI: AP dropped the station during the 4-way handshake, PSK mismatch suspected
+
+== nwifi's view of the lost roam and the reconnect
+[ 2456.527555] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00000007
+[ 2544.705091] (\drivers\network\nwifi\msm.c:1358) NWIFI: roaming started
+[ 2544.705091] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00020000
+[ 2544.705091] (\drivers\network\nwifi\msm.c:1379) NWIFI: roaming completed 0x0000000C
+[ 2545.257718] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00000007
+[ 2602.181768] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00000007
+[ 2661.619575] (\drivers\network\nwifi\msm.c:1358) NWIFI: roaming started
+[ 2661.619575] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00020000
+[ 2661.619575] (\drivers\network\nwifi\msm.c:1379) NWIFI: roaming completed 0x00000000
+[ 2662.213326] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00000007
+[ 2662.666452] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00000007
+[ 2885.211579] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x0001000F
+[ 2887.868837] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00000007

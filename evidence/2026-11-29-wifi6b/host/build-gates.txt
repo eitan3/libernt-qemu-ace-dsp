@@ -1,0 +1,6 @@
+== build-c1: 17 compile steps, 2 link steps, warnings 0, errors 0
+== build-c2: 9 compile steps, 1 link steps, warnings 0, errors 0
+== build-c3: 5 compile steps, 1 link steps, warnings 0, errors 0
+== build-c4: 13 compile steps, 2 link steps, warnings 0, errors 0
+== build-c5-f1: 8 compile steps, 1 link steps, warnings 0, errors 0
+== build-c6-oids: 8 compile steps, 1 link steps, warnings 0, errors 0

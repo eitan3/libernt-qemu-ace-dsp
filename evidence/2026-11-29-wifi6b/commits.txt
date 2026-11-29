@@ -1,0 +1,7 @@
+b2e37e48bed [WLANAPI_APITEST] Add the WlanLinkQuality source; its BSS-list rows test the weaker BSS, its connected rows the indication
+773f7344ccc [IWLBE] The ExtSTA capability is answered and the reset request writes its confirmation
+0f8c1fd4ce4 [IWLBE] The disconnect request completes after the disassociation, and fails with INVALID_STATE when there is no link
+b3e12305e9a [IWLBE][VWIFI][WLANAPI_APITEST] Report the link quality of the connected BSS, so the signal strength has a source
+8587d010d4e [VWIFI] The engine runs a queued job only when its due time has come
+1afdfcd9f7e [WLANSVC] Scan right after a disconnect or a link loss, restart the auto-connect spacing, and leave the disconnected network alone
+f043e098cf0 [WLANSVC][IWLBE] A connection completes by its own status, a lost roam ends disconnected, and a failed scan is a scan failure

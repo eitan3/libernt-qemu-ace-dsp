@@ -1,0 +1,6 @@
+mut  change                                                     verdict
+m1   not associated -> PENDING instead of INVALID_STATE         killed: t_disc.c:24: TestNotAssociated
+m2   the watchdog never fires (timeout ignored)                 killed: t_disc.c:63: TestWatchdog
+m3   the indication hands the request back but keeps it held    killed: t_disc.c:47: TestCompletedByIndication
+m4   a superseded request is dropped, not handed back           killed: t_disc.c:78: TestSuperseded
+m5   the watchdog completes one tick early                      killed: t_disc.c:63: TestWatchdog

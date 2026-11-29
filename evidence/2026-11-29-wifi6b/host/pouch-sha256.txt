@@ -1,0 +1,5 @@
+6de947b04167d653  output-Clang-amd64-debug/base/services/wlansvc/wlansvc.exe
+d00cb802db9efdbe  output-Clang-amd64-debug/drivers/network/dd/vwifi/vwifi.sys
+0679ba0fe97666e6  output-Clang-amd64-debug/drivers/network/nwifi/nwifi.sys
+05b166971dd8085b  output-Clang-amd64-debug/drivers/network/dd/iwlbe/iwlbe.sys
+18cd15ade4db41cb  /tmp/wifi6b/wlanapi_apitest.exe

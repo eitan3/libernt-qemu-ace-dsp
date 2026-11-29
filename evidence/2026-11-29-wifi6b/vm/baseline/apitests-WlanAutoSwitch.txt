@@ -1,0 +1,5 @@
+autoswitch.c:126: Test failed: No automatic switch to ReactOS-Open after disconnect within 25s (state 0)
+autoswitch.c:130: Test failed: Reconnected to , expected the stronger ReactOS-Open
+autoswitch.c:131: Test failed: No connection-complete notification for the automatic switch
+
+WlanAutoSwitch: 12 tests executed (0 marked as todo, 3 failures), 0 skipped.
