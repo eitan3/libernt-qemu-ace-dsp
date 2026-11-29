@@ -731,6 +731,23 @@ filled from measurements on the real device; "—" means not yet measured.
 
 ## Evidence index
 
+### 2026-11-29-wifi3 (WIFI-3: the first-boot path of the BE200 driver on `network_be200_wifi` read against the reference for image #4; two deviations found and fixed -- the receive buffers are posted before the firmware starts, the paging image stays in DRAM until the device stops -- and the bus-callback guard)
+
+| Run | What it shows |
+|---|---|
+| `README.md`, `commits.txt` | the round's record: the findings with their reference lines, the fixes `fa46674deae` and `921294b77ca`, the guard commits `5ae432d68f1` / `3ef8b114016` / `246b3da5912` |
+| `host/` | the gates: the 0-warning builds (`build-*.txt`), cppcheck, `ctest-final.txt` (11/11), the `iwlbe.bus_glue` guard on the parent, before the change and on the tip (`bus-glue-*.txt`, its mutation row), `capabilities-real-file.txt` and `tlvwalk-real-file.txt` (the firmware file's TLVs walked read-only), `dprint-scan.txt` |
+| `tools-used/` | `build-gate.sh`, `run-host-tests.sh`, `dprint-scan.py`, `caps.py`, `tlvwalk.py` |
+
+### 2026-11-28-wifi2 (WIFI-2: the network drivers on real hardware, Phase 2 -- the Ethernet miniport header, the iwlbe receive engine, MSI and the boot diagnostics, eight commits to `832c106a140`; the host tests and the VM rows; nothing here was driven on real hardware)
+
+| Run | What it shows |
+|---|---|
+| `README.md`, `host/commits.txt` | the round's record and the eight commits (`17b4a5e6670` to `832c106a140`) |
+| `host/` | the 0-warning build gate, cppcheck (the kernel units and the host tests), the host test results |
+| `vm/`, `attempts/` | the network image's VHD under a fresh overlay: the two boots of the branch's drivers carried in on the data disk (the rtl8125 and iwlbe registration rows), the audio image's attribution boot, the wlanapi apitests (their five failures are on the pristine image too) |
+| `tools-used/` | `vmcommon.sh` and the round's scripts |
+
 ### 2026-11-28-p5-e5fix (P5 E5-fixes: the DSP endpoint's form factor 10 in the registry of the image `test-audio-p5final-486b024c9b1` (N16-21, the NT form of the interface path); the stream test after the tray's mute key (N16-23); the crash mid-stream with `crash-async` at the first open and the recovery (N16-25); the Wi-Fi service confirmed running at boot -- the hive's line was never wrong, WIFI-1 read the `\n` of `drivers\nwifi.sys` as a line break; the host gates 326/0, mutation m54)
 
 | Run | What it shows |
