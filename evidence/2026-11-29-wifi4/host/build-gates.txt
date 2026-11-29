@@ -1,0 +1,9 @@
+== build gate baseline: 8 compile steps, 1 link steps, warnings 0, errors 0; linked: iwlbe.sys 
+== build gate b1: 8 compile steps, 1 link steps, warnings 0, errors 0; linked: iwlbe.sys 
+== build gate b6a: 18 compile steps, 1 link steps, warnings 0, errors 0; linked: hal.dll 
+== build gate b6b: 42 compile steps, 1 link steps, warnings 0, errors 0; linked: ndis.sys 
+== build gate b6c: 42 compile steps, 1 link steps, warnings 0, errors 0; linked: ndis.sys 
+== build gate b4: 8 compile steps, 1 link steps, warnings 0, errors 0; linked: iwlbe.sys 
+== build gate b5: 8 compile steps, 1 link steps, warnings 0, errors 0; linked: iwlbe.sys 
+== build gate b7: 8 compile steps, 1 link steps, warnings 0, errors 0; linked: iwlbe.sys 
+== build gate final: 68 compile steps, 3 link steps, warnings 0, errors 0; linked: iwlbe.sys hal.dll ndis.sys 

@@ -1,0 +1,5 @@
+scratch: 1724 bytes as the ROM reads them, mac id 0x472, 431 dwords, control 0x000F0000
+scratch: a count past 64 entries stops at the array
+context: 104 bytes, mtr 4 mcr 13, scratch size 1660
+scratch: the first 12 bytes are 72 04 00 00 af 01 00 00 00 00 0f 00
+iwlbe ctxt: 4 tests passed

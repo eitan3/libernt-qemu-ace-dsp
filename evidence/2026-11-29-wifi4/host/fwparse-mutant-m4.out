@@ -1,0 +1,1 @@
+bin-m4: <home>/Projects/LiberNT/submodules/host-tests/iwlbe/t_fwparse.c:116: TestInTreeImage: Assertion `Fw.PcCount == 7' failed.

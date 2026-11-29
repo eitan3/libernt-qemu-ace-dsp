@@ -1,0 +1,7 @@
+ninja: Entering directory `/tmp/ht-e1a'
+[1/6] Building C object iwlbe/CMakeFiles/iwlbe_bus.dir/t_bus.c.o
+[2/6] Building C object iwlbe/CMakeFiles/iwlbe_ctxt.dir/t_ctxt.c.o
+[3/6] Building C object iwlbe/CMakeFiles/iwlbe_fwparse.dir/t_fwparse.c.o
+[4/6] Linking C executable iwlbe/iwlbe_bus
+[5/6] Linking C executable iwlbe/iwlbe_ctxt
+[6/6] Linking C executable iwlbe/iwlbe_fwparse

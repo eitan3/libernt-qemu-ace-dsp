@@ -1,0 +1,77 @@
+ninja: Entering directory `<home>/Projects/LiberNT/output-Clang-amd64-debug'
+[0/2] Re-checking globbed directories...
+[0/552] Performing build step for 'host-tools'
+[1/1] Stamping the build with its branch, commit and time
+[2/75] Performing install step for 'host-tools'
+[3/75] Completed 'host-tools'
+[4/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/cmos.c.obj
+[5/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/beep.c.obj
+[6/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/drive.c.obj
+[7/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/dma.c.obj
+[8/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/halinit.c.obj
+[9/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/memory.c.obj
+[10/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/nmi.c.obj
+[11/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/misc.c.obj
+[12/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/kdpci.c.obj
+[13/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/gsihints.c.obj
+[14/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/pic.c.obj
+[15/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/usage.c.obj
+[16/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/reboot.c.obj
+[17/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/sysinfo.c.obj
+[18/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/x86bios.c.obj
+[19/75] Building C object hal/halx86/CMakeFiles/lib_hal_generic.dir/generic/portio.c.obj
+[20/75] Building C object hal/halx86/CMakeFiles/lib_hal_smp.dir/generic/buildtype.c.obj
+[21/75] Building C object hal/halx86/CMakeFiles/lib_hal_smp.dir/generic/spinlock.c.obj
+[22/75] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/trans.c.obj
+[23/75] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/fwparse.c.obj
+[24/75] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/iwlbe.c.obj
+[25/75] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mac.c.obj
+[26/75] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/rx.c.obj
+[27/75] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/oid.c.obj
+[28/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/40stubs.c.obj
+[29/75] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/ucode.c.obj
+[30/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/30stubs.c.obj
+[31/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/cl.c.obj
+[32/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/buffer.c.obj
+[33/75] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mlme.c.obj
+[34/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/co.c.obj
+[35/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/50stubs.c.obj
+[36/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/cm.c.obj
+[37/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/config.c.obj
+[38/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/control.c.obj
+[39/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/efilter.c.obj
+[40/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/io.c.obj
+[41/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/hardware.c.obj
+[42/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/memory.c.obj
+[43/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/miniport.c.obj
+[44/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/main.c.obj
+[45/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/misc.c.obj
+[46/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/time.c.obj
+[47/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/protocol.c.obj
+[48/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60filterdrv.c.obj
+[49/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/workitem.c.obj
+[50/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60protocol.c.obj
+[51/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/string.c.obj
+[52/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60protodata.c.obj
+[53/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60sriov.c.obj
+[54/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60idle.c.obj
+[55/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60device.c.obj
+[56/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60config.c.obj
+[57/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60nbl.c.obj
+[58/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60io.c.obj
+[59/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60driver.c.obj
+[60/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60wdf.c.obj
+[61/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60wdidot11.c.obj
+[62/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60wdidata.c.obj
+[63/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60adapter.c.obj
+[64/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60wdi.c.obj
+[65/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60oid.c.obj
+[66/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60thunk_rx.c.obj
+[67/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60thunk_tx.c.obj
+[68/75] Linking C shared module drivers/network/dd/iwlbe/iwlbe.sys
+[69/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60ifprov.c.obj
+[70/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60filter.c.obj
+[71/75] Linking C shared module hal/halx86/hal.dll
+[72/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60processor.c.obj
+[73/75] Building C object drivers/network/ndis/CMakeFiles/ndis.dir/ndis/60util.c.obj
+[74/75] Linking C shared module drivers/network/ndis/ndis.sys

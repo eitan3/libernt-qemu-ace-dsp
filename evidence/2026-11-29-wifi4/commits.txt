@@ -1,0 +1,7 @@
+87a8fdf3c5d [IWLBE] The receive ring holds the reference's 8192 descriptors
+e7c8aa0d7e4 [IWLBE] The boot snapshot leaves the peripherals alone while the firmware boots; the load status word goes
+13a71f9bbba [IWLBE] The receive engine is the firmware's: no host receive register, the first write pointer at ALIVE
+49b2131b7d9 [NDIS] NdisMAllocateSharedMemory's note states what the flag does
+783eef01bb7 [NDIS] The NDIS 6 bridge passes the caller's Cached flag to the common buffer
+eebf666a35f [HAL] HalAllocateCommonBuffer honours CacheEnabled
+ae1c58f2a37 [IWLBE] Boot diagnostics: the memory map, the receive configuration and the boot's end state

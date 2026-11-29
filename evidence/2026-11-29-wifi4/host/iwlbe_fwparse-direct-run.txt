@@ -1,0 +1,7 @@
+image: version 109, 69 sections (29/19/19), IML 13944, PNVM 295636, phy 0x00330018
+pc table: 7 registers, UMAC 0x00d05c18, LMAC1 0x00d05c20, LMAC2 0x00d05c24, TCM/RCM at 0x00a/0x00b
+pnvm: the image's SKU gives two chunks (1656 and 28292 bytes), a wrong SKU or radio none
+pnvm: a synthetic container: three SKU words, the offset word kept, a skipped chunk dropped
+rules: bad magic, short file, long TLV and a missing IML refused; TLVs padded to 4
+pc table rules: a partial entry dropped, a short table empty, the cap held
+iwlbe fwparse: 5 tests passed

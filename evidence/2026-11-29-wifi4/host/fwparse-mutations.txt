@@ -1,0 +1,6 @@
+mutant  change                                   killed by
+m1      IWL_PC_ENTRY_SIZE 36 -> 34              t_fwparse.c:118: TestInTreeImage
+m2      address offset 32 -> 28                 t_fwparse.c:117: TestInTreeImage
+m3      whole-entry bound -> any length         t_fwparse.c:308: TestPcTableRules
+m4      case IWL_TLV_CURRENT_PC -> case 67      t_fwparse.c:116: TestInTreeImage
+m5      the cap IWL_PC_MAX -> IWL_PC_MAX + 1    (segfault: the entry past the table written)

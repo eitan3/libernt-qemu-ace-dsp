@@ -1,0 +1,1 @@
+bin-m1: <home>/Projects/LiberNT/submodules/host-tests/iwlbe/t_fwparse.c:118: TestInTreeImage: Assertion `strcmp((const char *)Fw.Pc[1].Name, "LMAC1 CURRENT PC") == 0 && Fw.Pc[1].Address == 0x00d05c20' failed.
