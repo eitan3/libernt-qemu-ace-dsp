@@ -1,0 +1,24 @@
+ninja: Entering directory `<home>/Projects/LiberNT/output-Clang-amd64-debug'
+[0/2] Re-checking globbed directories...
+[0/377] Performing build step for 'host-tools'
+[1/1] Stamping the build with its branch, commit and time
+[2/22] Performing install step for 'host-tools'
+[3/22] Completed 'host-tools'
+[4/22] Building C object drivers/bus/pci/CMakeFiles/pci.dir/arb.c.obj
+[5/22] Building C object drivers/bus/pci/CMakeFiles/pci.dir/config.c.obj
+[6/22] Building C object drivers/bus/pci/CMakeFiles/pci.dir/hookhal.c.obj
+[7/22] Building C object drivers/bus/pci/CMakeFiles/pci.dir/pci.c.obj
+[8/22] Building C object drivers/bus/pci/CMakeFiles/pci.dir/intrconn.c.obj
+[9/22] Building C object drivers/bus/pci/CMakeFiles/pci.dir/fdo.c.obj
+[10/22] Building C object drivers/bus/pci/CMakeFiles/pci.dir/pciids.c.obj
+[11/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/iwlbe.c.obj
+[12/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/fwparse.c.obj
+[13/22] Building C object drivers/bus/pci/CMakeFiles/pci.dir/pdo.c.obj
+[14/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mac.c.obj
+[15/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/rx.c.obj
+[16/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/ucode.c.obj
+[17/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mlme.c.obj
+[18/22] Linking C shared module drivers/bus/pci/pci.sys
+[19/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/trans.c.obj
+[20/22] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/oid.c.obj
+[21/22] Linking C shared module drivers/network/dd/iwlbe/iwlbe.sys
