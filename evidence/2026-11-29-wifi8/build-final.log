@@ -1,0 +1,15 @@
+ninja: Entering directory `output-Clang-amd64-debug'
+[0/2] Re-checking globbed directories...
+[0/368] Performing build step for 'host-tools'
+[1/1] Stamping the build with its branch, commit and time
+[2/13] Performing install step for 'host-tools'
+[3/13] Completed 'host-tools'
+[4/13] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/fwparse.c.obj
+[5/13] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mac.c.obj
+[6/13] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/iwlbe.c.obj
+[7/13] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/rx.c.obj
+[8/13] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/ucode.c.obj
+[9/13] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/mlme.c.obj
+[10/13] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/oid.c.obj
+[11/13] Building C object drivers/network/dd/iwlbe/CMakeFiles/iwlbe.dir/trans.c.obj
+[12/13] Linking C shared module drivers/network/dd/iwlbe/iwlbe.sys

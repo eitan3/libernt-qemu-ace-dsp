@@ -1,0 +1,35 @@
+Test project /tmp/ht-e1a
+      Start  5: ndis.rnr
+ 1/15 Test  #5: ndis.rnr .........................   Passed    0.00 sec
+      Start  6: ndis.poll
+ 2/15 Test  #6: ndis.poll ........................   Passed    0.00 sec
+      Start  7: ndis.rtl8125
+ 3/15 Test  #7: ndis.rtl8125 .....................   Passed    0.00 sec
+      Start  8: ndis.nvnet_rx_burst
+ 4/15 Test  #8: ndis.nvnet_rx_burst ..............   Passed    0.10 sec
+      Start  9: ndis.vmxnet3_rx_burst
+ 5/15 Test  #9: ndis.vmxnet3_rx_burst ............   Passed    0.09 sec
+      Start 10: ndis.e1000_interrupt_rearm
+ 6/15 Test #10: ndis.e1000_interrupt_rearm .......   Passed    0.09 sec
+      Start 11: ndis.miniport_characteristics
+ 7/15 Test #11: ndis.miniport_characteristics ....   Passed    0.45 sec
+      Start 12: iwlbe.bus
+ 8/15 Test #12: iwlbe.bus ........................   Passed    0.00 sec
+      Start 13: iwlbe.ctxt
+ 9/15 Test #13: iwlbe.ctxt .......................   Passed    0.00 sec
+      Start 14: iwlbe.disc
+10/15 Test #14: iwlbe.disc .......................   Passed    0.00 sec
+      Start 15: iwlbe.wait
+11/15 Test #15: iwlbe.wait .......................   Passed    0.00 sec
+      Start 16: iwlbe.fwparse
+12/15 Test #16: iwlbe.fwparse ....................   Passed    0.00 sec
+      Start 17: iwlbe.cmds
+13/15 Test #17: iwlbe.cmds .......................   Passed    0.00 sec
+      Start 18: iwlbe.cap
+14/15 Test #18: iwlbe.cap ........................   Passed    0.00 sec
+      Start 19: iwlbe.bus_glue
+15/15 Test #19: iwlbe.bus_glue ...................   Passed    0.09 sec
+
+100% tests passed out of 15
+
+Total Test time (real) =   0.83 sec

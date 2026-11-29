@@ -1,0 +1,346 @@
+diff --git a/base/shell/explorer/trayflyouts.cpp b/base/shell/explorer/trayflyouts.cpp
+index 994b0077d57..42b5461d075 100644
+--- a/base/shell/explorer/trayflyouts.cpp
++++ b/base/shell/explorer/trayflyouts.cpp
+@@ -7330,6 +7330,9 @@ struct TFYNETROW
+     BOOL bHasProfile;
+     BOOL bSecure;
+     BOOL bConnectable;
++    BOOL bHidden;      /* a hidden BSS (an empty SSID): its name is asked for */
++    BOOL bAdd;         /* the "Add network" row */
++    BOOL bManual;      /* a profile the user types the name of: nonBroadcast */
+     DOT11_AUTH_ALGORITHM auth;
+     DOT11_CIPHER_ALGORITHM cipher;
+     RECT rc;
+@@ -7348,6 +7351,7 @@ struct TFYNETCACHE
+     TFYNETROW Wlan[24];
+     DWORD nAdapters;
+     DWORD nWlan;
++    GUID WlanIface;
+     int nWlanIfaces;
+     BOOL bWifiOn;
+     BOOL bValid;
+@@ -7501,6 +7505,9 @@ TfyCollectWlanRows(TFYNETCACHE *pCache, BOOL bScan)
+         const GUID *pGuid = &pInterfaces->InterfaceInfo[i].InterfaceGuid;
+         PWLAN_AVAILABLE_NETWORK_LIST pNetworks = NULL;
+ 
++        if (i == 0)
++            pCache->WlanIface = *pGuid;
++
+         if (pfnQuery)
+         {
+             DWORD cb = 0;
+@@ -7535,13 +7542,16 @@ TfyCollectWlanRows(TFYNETCACHE *pCache, BOOL bScan)
+             DWORD iWorst = 0;
+ 
+             if (pNet->dot11Ssid.uSSIDLength == 0)
+-                continue;
+-            cch = MultiByteToWideChar(CP_UTF8, 0, (LPCSTR)pNet->dot11Ssid.ucSSID,
+-                                      pNet->dot11Ssid.uSSIDLength,
+-                                      szSsid, _countof(szSsid) - 1);
+-            if (!cch)
+-                continue;
+-            szSsid[cch] = 0;
++                szSsid[0] = 0;   /* a hidden BSS: listed as "Hidden network" (one row per interface) */
++            else
++            {
++                cch = MultiByteToWideChar(CP_UTF8, 0, (LPCSTR)pNet->dot11Ssid.ucSSID,
++                                          pNet->dot11Ssid.uSSIDLength,
++                                          szSsid, _countof(szSsid) - 1);
++                if (!cch)
++                    continue;
++                szSsid[cch] = 0;
++            }
+             for (DWORD r = 0; r < pCache->nWlan; r++)
+             {
+                 TFYNETROW *pExisting = &pCache->Wlan[r];
+@@ -7573,6 +7583,8 @@ TfyCollectWlanRows(TFYNETCACHE *pCache, BOOL bScan)
+             pRow->bHasProfile = !!(pNet->dwFlags & WLAN_AVAILABLE_NETWORK_HAS_PROFILE);
+             pRow->bSecure = pNet->bSecurityEnabled;
+             pRow->bConnectable = pNet->bNetworkConnectable;
++            pRow->bHidden = pNet->dot11Ssid.uSSIDLength == 0;
++            pRow->bManual = pRow->bHidden;
+             pRow->auth = pNet->dot11DefaultAuthAlgorithm;
+             pRow->cipher = pNet->dot11DefaultCipherAlgorithm;
+             StringCchCopyW(pRow->szName, _countof(pRow->szName), szSsid);
+@@ -7767,6 +7779,8 @@ public:
+     int m_iHotBtn;
+     BOOL m_bAutoConnect;
+     BOOL m_bPassMode;
++    BOOL m_bNamePrompt;   /* the edit asks for the network's name, not its key */
++    int m_cNetworks;
+     BOOL m_bScanning;
+     BOOL m_bScanPending;
+     BOOL m_bLaunching;
+@@ -7809,7 +7823,7 @@ public:
+                         m_pfnClose(NULL), m_pfnFree(NULL),
+                         m_hwndEdit(NULL), m_hbrEdit(NULL),
+                         m_iHot(TFY_NETHIT_NONE), m_iSel(-1), m_iHotBtn(0),
+-                        m_bAutoConnect(TRUE), m_bPassMode(FALSE), m_bScanning(FALSE),
++                        m_bAutoConnect(TRUE), m_bPassMode(FALSE), m_bNamePrompt(FALSE), m_cNetworks(0), m_bScanning(FALSE),
+                         m_bScanPending(FALSE), m_bLaunching(FALSE), m_nWlanScroll(0), m_iWlanFirst(0),
+                         m_bWlanLoading(FALSE), m_SpinT0(0),
+                         m_bConnecting(FALSE), m_bTracking(FALSE), m_nIfaces(0),
+@@ -8035,14 +8049,31 @@ public:
+             m_Rows.Add(row);
+         }
+         m_iWlanFirst = (int)m_Rows.GetCount();
+-        if (g_NetCache.nWlan > nWlanUp)
++        m_cNetworks = 0;
++        if (g_NetCache.nWlan > nWlanUp || g_NetCache.nWlanIfaces > 0)
+         {
+             AddSection(L"Wireless Network Connection");
+             m_iWlanFirst = (int)m_Rows.GetCount();
+             for (DWORD k = 0; k < g_NetCache.nWlan; k++)
+             {
+                 if (!g_NetCache.Wlan[k].bConnected)
++                {
+                     m_Rows.Add(g_NetCache.Wlan[k]);
++                    m_cNetworks++;
++                }
++            }
++            if (g_NetCache.nWlanIfaces > 0)
++            {
++                /* The Add-network row: the name and the key are typed, the profile is
++                 * nonBroadcast (a hidden network connects by it). */
++                TFYNETROW add;
++                ZeroMemory(&add, sizeof(add));
++                add.nType = 2;
++                add.bAdd = TRUE;
++                add.bManual = TRUE;
++                add.bSecure = TRUE;
++                add.ifGuid = g_NetCache.WlanIface;
++                m_Rows.Add(add);
+             }
+         }
+         m_nIfaces = g_NetCache.nWlanIfaces;
+@@ -8063,7 +8094,7 @@ public:
+         {
+             for (SIZE_T i = 0; i < m_Rows.GetCount(); i++)
+             {
+-                if (m_Rows[i].nType == 2 && !wcscmp(m_Rows[i].szName, szKeep))
++                if (m_Rows[i].nType == 2 && !wcscmp(RowDisplayName(m_Rows[i]), szKeep))
+                 {
+                     m_iSel = (int)i;
+                     break;
+@@ -8073,6 +8104,7 @@ public:
+         if (m_iSel < 0)
+         {
+             m_bPassMode = FALSE;
++            m_bNamePrompt = FALSE;
+             m_szSelName[0] = 0;
+             HideEdit();
+         }
+@@ -8080,7 +8112,7 @@ public:
+         {
+             for (SIZE_T i = 0; i < m_Rows.GetCount(); i++)
+             {
+-                if (m_Rows[i].nType == 2 && !wcscmp(m_Rows[i].szName, szKeep) && !m_Rows[i].bConnected)
++                if (m_Rows[i].nType == 2 && !wcscmp(RowDisplayName(m_Rows[i]), szKeep) && !m_Rows[i].bConnected)
+                     StringCchCopyW(m_Rows[i].szStatus, _countof(m_Rows[i].szStatus), L"Connecting...");
+             }
+         }
+@@ -8512,22 +8544,35 @@ public:
+ 
+     BOOL IsConnectingRow(const TFYNETROW &row) const
+     {
+-        return m_bConnecting && !row.bConnected && m_szSelName[0] && !wcscmp(row.szName, m_szSelName);
++        return m_bConnecting && !row.bConnected && m_szSelName[0] && !wcscmp(RowDisplayName(row), m_szSelName);
++    }
++
++    /* A hidden BSS and the Add-network row have no SSID: the profile's name when the
++     * scan matched the BSS to one, else what the row is. */
++    LPCWSTR RowDisplayName(const TFYNETROW &row) const
++    {
++        if (row.szName[0])
++            return row.szName;
++        if (row.bAdd)
++            return L"Add network";
++        return row.szProfile[0] ? row.szProfile : L"Hidden network";
+     }
+ 
+     LPCWSTR RowButtonText(const TFYNETROW &row) const
+     {
++        if (row.bAdd)
++            return L"Add";
+         if (row.bConnected)
+             return L"Disconnect";
+         return IsConnectingRow(row) ? L"Cancel" : L"Connect";
+     }
+ 
+-    VOID ShowEdit()
++    VOID ShowEdit(BOOL bPassword = TRUE)
+     {
+         if (!m_hwndEdit)
+         {
+             m_hwndEdit = CreateWindowExW(0, L"EDIT", NULL,
+-                                         WS_CHILD | ES_PASSWORD | ES_AUTOHSCROLL | ES_LEFT,
++                                         WS_CHILD | ES_AUTOHSCROLL | ES_LEFT,
+                                          0, 0, Sc(200), Sc(24), m_hWnd, (HMENU)(INT_PTR)TFY_NET_EDIT_ID,
+                                          hExplorerInstance, NULL);
+             if (!m_hwndEdit)
+@@ -8536,6 +8581,8 @@ public:
+             ::SendMessageW(m_hwndEdit, EM_SETLIMITTEXT, 64, 0);
+             SetWindowSubclass(m_hwndEdit, TfyFlyoutEditSubclassProc, 1, 0);
+         }
++        ::SendMessageW(m_hwndEdit, EM_SETPASSWORDCHAR, bPassword ? 0x25CF : 0, 0);
++        ::InvalidateRect(m_hwndEdit, NULL, TRUE);
+         ::SetWindowTextW(m_hwndEdit, L"");
+         ::ShowWindow(m_hwndEdit, SW_SHOWNOACTIVATE);
+         ::SetFocus(m_hwndEdit);
+@@ -8593,13 +8640,14 @@ public:
+             StringCchPrintfW(szXml, _countof(szXml),
+                 L"<?xml version=\"1.0\"?>"
+                 L"<WLANProfile xmlns=\"http://www.microsoft.com/networking/WLAN/profile/v1\">"
+-                L"<name>%s</name><SSIDConfig><SSID><name>%s</name></SSID></SSIDConfig>"
++                L"<name>%s</name><SSIDConfig><SSID><name>%s</name></SSID>%s</SSIDConfig>"
+                 L"<connectionType>ESS</connectionType><connectionMode>%s</connectionMode>"
+                 L"<MSM><security><authEncryption><authentication>%s</authentication>"
+                 L"<encryption>%s</encryption><useOneX>false</useOneX></authEncryption>"
+                 L"<sharedKey><keyType>passPhrase</keyType><protected>false</protected>"
+                 L"<keyMaterial>%s</keyMaterial></sharedKey></security></MSM></WLANProfile>",
+-                szSsid, szSsid, m_bAutoConnect ? L"auto" : L"manual",
++                szSsid, szSsid, row.bManual ? L"<nonBroadcast>true</nonBroadcast>" : L"",
++                m_bAutoConnect ? L"auto" : L"manual",
+                 AuthName(row), CipherName(row), szKey);
+         }
+         else
+@@ -8607,12 +8655,13 @@ public:
+             StringCchPrintfW(szXml, _countof(szXml),
+                 L"<?xml version=\"1.0\"?>"
+                 L"<WLANProfile xmlns=\"http://www.microsoft.com/networking/WLAN/profile/v1\">"
+-                L"<name>%s</name><SSIDConfig><SSID><name>%s</name></SSID></SSIDConfig>"
++                L"<name>%s</name><SSIDConfig><SSID><name>%s</name></SSID>%s</SSIDConfig>"
+                 L"<connectionType>ESS</connectionType><connectionMode>%s</connectionMode>"
+                 L"<MSM><security><authEncryption><authentication>open</authentication>"
+                 L"<encryption>none</encryption><useOneX>false</useOneX></authEncryption>"
+                 L"</security></MSM></WLANProfile>",
+-                szSsid, szSsid, m_bAutoConnect ? L"auto" : L"manual");
++                szSsid, szSsid, row.bManual ? L"<nonBroadcast>true</nonBroadcast>" : L"",
++                m_bAutoConnect ? L"auto" : L"manual");
+         }
+         DWORD dwRet = m_pfnSetProfile(m_hWlan, &row.ifGuid, 0, szXml, NULL, TRUE, NULL, &dwReason);
+         SecureZeroMemory(szXml, sizeof(szXml));
+@@ -8644,6 +8693,15 @@ public:
+             InvalidateRect(NULL, FALSE);
+             return;
+         }
++        if (row.bManual && !row.szName[0])
++        {
++            m_bNamePrompt = TRUE;
++            m_bPassMode = TRUE;
++            Relayout();
++            ShowEdit(FALSE);
++            Relayout();
++            return;
++        }
+         if (NeedsKey(row) && (!pszKey || !pszKey[0]))
+         {
+             m_bPassMode = TRUE;
+@@ -8665,6 +8723,7 @@ public:
+                 {
+                     SetRowFailed(row, L"Can't save the network profile");
+                     m_bPassMode = FALSE;
++                    m_bNamePrompt = FALSE;
+                     HideEdit();
+                     Relayout();
+                     return;
+@@ -8682,6 +8741,7 @@ public:
+             params.pDot11Ssid = &ssid;
+         }
+         m_bPassMode = FALSE;
++        m_bNamePrompt = FALSE;
+         HideEdit();
+         StringCchCopyW(m_szSelName, _countof(m_szSelName), row.szName);
+         if (m_pfnConnect(m_hWlan, &row.ifGuid, &params, NULL) == ERROR_SUCCESS)
+@@ -8769,6 +8829,28 @@ public:
+             return;
+         szKey[0] = 0;
+         ::GetWindowTextW(m_hwndEdit, szKey, _countof(szKey));
++        if (m_bNamePrompt)
++        {
++            TFYNETROW &row = m_Rows[m_iSel];
++
++            /* A hidden BSS and the Add-network row: the name the user typed is the
++             * profile's (nonBroadcast, so a hidden BSS is matched to it: match.h); the
++             * key prompt follows for the secured profile. */
++            if (wcslen(szKey) > DOT11_SSID_MAX_LENGTH)
++            {
++                StringCchCopyW(m_szBanner, _countof(m_szBanner), L"The name is too long (32 bytes at most)");
++                Relayout();
++                return;
++            }
++            StringCchCopyW(row.szName, _countof(row.szName), szKey);
++            row.bHidden = FALSE;
++            row.bAdd = FALSE;
++            StringCchCopyW(m_szSelName, _countof(m_szSelName), szKey);
++            m_bNamePrompt = FALSE;
++            ShowEdit(TRUE);
++            Relayout();
++            return;
++        }
+         if (wcslen(szKey) < 8)
+         {
+             StringCchCopyW(m_szBanner, _countof(m_szBanner), L"The security key must be at least 8 characters");
+@@ -8785,6 +8867,7 @@ public:
+     VOID CancelPassword()
+     {
+         m_bPassMode = FALSE;
++        m_bNamePrompt = FALSE;
+         HideEdit();
+         if (!wcscmp(m_szBanner, L"The security key must be at least 8 characters") ||
+             !wcscmp(m_szBanner, TFY_WLAN_WRONG_KEY_TEXT))
+@@ -8811,7 +8894,7 @@ public:
+                     m_nWlanScroll = nWlanIndex;
+                 else if (nWlanIndex >= m_nWlanScroll + m_nVisRows)
+                     m_nWlanScroll = nWlanIndex - m_nVisRows + 1;
+-                StringCchCopyW(m_szSelName, _countof(m_szSelName), m_Rows[i].szName);
++                StringCchCopyW(m_szSelName, _countof(m_szSelName), RowDisplayName(m_Rows[i]));
+             }
+             else
+                 m_szSelName[0] = 0;
+@@ -8978,7 +9061,7 @@ public:
+                 rcName.bottom = cyMid + Sc(1);
+                 rcStatus.top = cyMid + Sc(1);
+                 rcStatus.bottom = cyMid + Sc(20);
+-                DrawTextW(hdc, row.szName, -1, &rcName, DT_SINGLELINE | DT_BOTTOM | DT_END_ELLIPSIS | DT_NOPREFIX);
++                DrawTextW(hdc, RowDisplayName(row), -1, &rcName, DT_SINGLELINE | DT_BOTTOM | DT_END_ELLIPSIS | DT_NOPREFIX);
+                 if (row.bConnected && (!pszStatus[0] || !wcsncmp(pszStatus, L"Connected", 9)))
+                     pszStatus = row.bSecure ? L"Connected, secured" : L"Connected";
+                 else if (!pszStatus[0])
+@@ -9004,7 +9087,7 @@ public:
+ 
+                 SelectObject(hdc, m_hFontSmall);
+                 SetTextColor(hdc, m_Pal.PanelText);
+-                DrawTextW(hdc, L"Enter the network security key", -1, &rcPrompt, DT_SINGLELINE | DT_VCENTER | DT_NOPREFIX);
++                DrawTextW(hdc, m_bNamePrompt ? L"Enter the network's name" : L"Enter the network security key", -1, &rcPrompt, DT_SINGLELINE | DT_VCENTER | DT_NOPREFIX);
+                 TfyFillRound(hdc, &rcEditFrame, Sc(4), TfyMix(m_Pal.PanelBg, m_Pal.PanelText, 70), crRow);
+                 InflateRect(&rcEditFrame, -1, -1);
+                 TfyFillRound(hdc, &rcEditFrame, Sc(3), TfyMix(m_Pal.PanelBg, m_Pal.PanelText, 20),
+@@ -9272,7 +9355,7 @@ public:
+                     DrawGlyph(hdcMem, &rcSaved, L"save_20_regular", Sc(16), m_Pal.DimText);
+                     rcSsid.right = rcSaved.left - Sc(6);
+                 }
+-                DrawTextW(hdcMem, row.szName, -1, &rcSsid,
++                DrawTextW(hdcMem, RowDisplayName(row), -1, &rcSsid,
+                           DT_SINGLELINE | DT_VCENTER | DT_END_ELLIPSIS | DT_NOPREFIX);
+                 if (bExpanded)
+                 {
+@@ -9298,7 +9381,7 @@ public:
+                         RECT rcPrompt = { rcRow.left + Sc(40), rcRow.top + nHeadH, rcRow.right - Sc(8), rcRow.top + nHeadH + Sc(22) };
+                         SelectObject(hdcMem, m_hFontSmall);
+                         SetTextColor(hdcMem, m_Pal.PanelText);
+-                        DrawTextW(hdcMem, L"Enter the network security key", -1, &rcPrompt,
++                        DrawTextW(hdcMem, m_bNamePrompt ? L"Enter the network's name" : L"Enter the network security key", -1, &rcPrompt,
+                                   DT_SINGLELINE | DT_VCENTER | DT_NOPREFIX);
+                         HBRUSH hbrEditEdge = CreateSolidBrush(m_Pal.DimText);
+                         RECT rcEditFrame = row.rcEdit;
+@@ -9343,7 +9426,7 @@ public:
+         {
+             DrawLoadingSpinner(hdcMem);
+         }
+-        else if (m_Rows.GetCount() == 0 && !m_szBanner[0])
++        else if (m_cNetworks == 0 && !m_szBanner[0])
+         {
+             RECT rcNone = { Sc(26), Sc(84), rc.right - Sc(26), Sc(114) };
+             SelectObject(hdcMem, m_hFontSmall);

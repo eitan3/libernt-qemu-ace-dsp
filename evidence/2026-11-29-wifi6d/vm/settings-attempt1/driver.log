@@ -1,0 +1,11 @@
+2026-11-29T05:28:10Z VM settings started (lib-run pid 2333705, sockets /tmp/qad-vm.2333707, data disk /tmp/wifi6d/pouch/settings.img)
+2026-11-29T05:30:25Z console: Win+R, cmd.exe
+2026-11-29T05:30:50Z data disk: drive D: in the guest (1 marker)
+2026-11-29T05:32:03Z net stop wlansvc: output after about 60 s: 
+2026-11-29T05:32:16Z copy /y D:\SystemSettings.exe %SystemRoot%\system32\SystemSettings.exe: output after about 3 s: 	1 file(s) copied 
+2026-11-29T05:32:39Z copy /y D:\wlansvc.exe %SystemRoot%\system32\wlansvc.exe: output after about 3 s: 	1 file(s) copied 
+2026-11-29T05:33:42Z copy /y D:\vwifi.sys %SystemRoot%\system32\drivers\vwifi.sys && copy /y D:\nwifi.sys %SystemRoot%\system32\drivers\nwifi.sys: output after about 3 s: Access is denied.  
+2026-11-29T05:35:09Z net start wlansvc: output after about 60 s: 
+2026-11-29T05:35:27Z dir %SystemRoot%\system32\SystemSettings.exe %SystemRoot%\system32\wlansvc.exe %SystemRoot%\system32\drivers\vwifi.sys: output after about 3 s:  Volume in drive C is LiberNT  Volume Serial Number is 8A9A-347F   Directory of C:\Windows\system32   Directory of C:\Windows\system32  11/29/2026  07:28 AM         1,634,304 SystemSettings.exe 11/29/2026  07:28 AM           100,352 wlansvc.exe                2 File(s)      1,734,656 bytes                0 Dir(s)   Directory of C:\Windows\system32\drivers  11/29/2026  07:28 AM           274,432 vwifi.sys                1 File(s)        274,432 bytes                0 Dir(s)  84,770,295,808 bytes free 
+2026-11-29T05:35:35Z wlanscan: output after about 4 s: LiberNT Native WiFi scan  No wireless interfaces present. 
+2026-11-29T05:35:45Z D:\ihvcmd.exe on: output after about 4 s: WlanEnumInterfaces failed: 0 

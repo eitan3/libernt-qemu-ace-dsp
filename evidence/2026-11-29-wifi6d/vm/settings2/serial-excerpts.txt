@@ -1,0 +1,7 @@
+[ 2006.029528] (\drivers\network\dd\vwifi\oid.c:1022) VWIFI: IHV command: hidden BSS 'HiddenNet' on the air
+[ 2044.072672] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
+[ 2051.314951] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
+[ 2111.892255] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
+[ 2112.845383] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
+[ 2173.575687] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
+[ 2174.513189] (\drivers\network\dd\vwifi\engine.c:807) VWIFI: scan: hidden BSS 02:11:22:33:44:bb beacons only (empty SSID IE)
