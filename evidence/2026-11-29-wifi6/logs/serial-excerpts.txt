@@ -1,0 +1,67 @@
+# Serial log excerpts, WIFI-2 apitest boot (evidence/2026-11-28-wifi2/vm/apitests/serial.log)
+# GUIDs and MAC addresses redacted. Kernel time in seconds.milliseconds.
+
+## Window 1: WlanAutoSwitch (serial.log lines 147-172). Interface ready at 1137.2;
+##   arrival scan 1137.25; auto-config scan 1148.91; auto-connect (ReactOS-Roam) 1149.41 = t0;
+##   the test's WlanDisconnect 1149.94; then NO OID_DOT11_SCAN_REQUEST until the adapter is
+##   removed at 1177.2 (the 30 s throttle expires at t0+30 = 1179.4; the 60 s tick would be ~1199).
+
+[ 1135.872656] (\drivers\network\dd\vwifi\vwifi.c:407) VWIFI: DriverEntry
+[ 1135.872656] (\drivers\network\dd\vwifi\vwifi.c:153) VWIFI: MiniportInitializeEx (virtual radio)
+[ 1137.216385] (\drivers\network\dd\vwifi\vwifi.c:244) VWIFI: MiniportInitializeEx succeeded
+[ 1137.216385] (\drivers\network\nwifi\filter.c:270) NWIFI: attaching to '\Device\{guid}'
+[ 1137.216385] (\drivers\network\dd\vwifi\vwifi.c:350) VWIFI: MiniportRestartEx
+[ 1137.216385] (\drivers\network\nwifi\filter.c:379) NWIFI: interface 1 MAC xx:xx:xx:xx:xx:xx ready
+[ 1137.247635] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 1137.757387] (\drivers\network\dd\vwifi\engine.c:662) VWIFI: scan complete -> SCAN_CONFIRM
+[ 1148.905926] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 1149.406303] (\drivers\network\dd\vwifi\engine.c:662) VWIFI: scan complete -> SCAN_CONFIRM
+[ 1149.406303] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 1149.468803] (\drivers\network\dd\vwifi\engine.c:710) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 1149.468803] (\drivers\network\dd\vwifi\engine.c:779) VWIFI: AP dropped the station -> roam, first attempt fails
+[ 1149.468803] (\drivers\network\nwifi\msm.c:1358) NWIFI: roaming started
+[ 1149.468803] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00020000
+[ 1149.468803] (\drivers\network\nwifi\msm.c:1248) NWIFI: association failed status 0x00000001
+[ 1149.468803] (\drivers\network\nwifi\msm.c:1379) NWIFI: roaming completed 0x00000000
+[ 1149.647929] (\base\services\dhcpcsvc\dhcp\adapter.c:172) There is no active configuration!
+[ 1149.934555] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 1149.997055] (\drivers\network\dd\vwifi\engine.c:811) VWIFI: disconnect -> DISASSOCIATION + link down
+[ 1149.997055] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00000007
+[ 1177.204403] (\drivers\network\dd\vwifi\vwifi.c:316) VWIFI: MiniportPauseEx
+[ 1177.204403] (\drivers\network\nwifi\filter.c:327) NWIFI: detaching interface 1
+[ 1177.204403] (\drivers\network\dd\vwifi\vwifi.c:262) VWIFI: MiniportHaltEx
+[ 1177.204403] (\drivers\network\dd\vwifi\vwifi.c:389) VWIFI: DriverUnload
+[ 1177.353505] (\base\services\umpnpmgr\event.c:360) Safe removal: ROOT\NET\0000
+
+## Window 2: WlanReconnectAfterLostRoam (serial.log lines 441-451). The connect job and the
+##   roam-lost job share the timestamp 2043.335017 although the roam was scheduled +1000 ms.
+
+[ 2042.413139] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2042.928766] (\drivers\network\dd\vwifi\engine.c:662) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2042.928766] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 2043.272517] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 2043.335017] (\drivers\network\dd\vwifi\engine.c:662) VWIFI: scan complete -> SCAN_CONFIRM
+[ 2043.335017] (\drivers\network\dd\vwifi\engine.c:710) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 2043.335017] (\drivers\network\dd\vwifi\engine.c:757) VWIFI: AP dropped the station -> roam, every attempt fails
+[ 2043.335017] (\drivers\network\nwifi\msm.c:1358) NWIFI: roaming started
+[ 2043.335017] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00020000
+[ 2043.335017] (\drivers\network\nwifi\msm.c:1248) NWIFI: association failed status 0x00000001
+[ 2043.335017] (\drivers\network\nwifi\msm.c:1379) NWIFI: roaming completed 0x0000000C
+
+## Window 3: the same connect job for WlanConnectionRecovery's ReactOS-Roam (serial.log lines 155-167):
+##   identical collapse (connect and 'roam, first attempt fails' at 1149.468803); that test passes
+##   only because the fake roam ends connected.
+
+[ 1148.905926] (\drivers\network\dd\vwifi\oid.c:563) VWIFI: OID_DOT11_SCAN_REQUEST -> PENDING (async), scheduling SCAN_CONFIRM
+[ 1149.406303] (\drivers\network\dd\vwifi\engine.c:662) VWIFI: scan complete -> SCAN_CONFIRM
+[ 1149.406303] (\drivers\network\dd\vwifi\oid.c:588) VWIFI: OID_DOT11_CONNECT_REQUEST -> scheduling association
+[ 1149.468803] (\drivers\network\dd\vwifi\engine.c:710) VWIFI: connect -> assoc-start/complete/connect-complete
+[ 1149.468803] (\drivers\network\dd\vwifi\engine.c:779) VWIFI: AP dropped the station -> roam, first attempt fails
+[ 1149.468803] (\drivers\network\nwifi\msm.c:1358) NWIFI: roaming started
+[ 1149.468803] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00020000
+[ 1149.468803] (\drivers\network\nwifi\msm.c:1248) NWIFI: association failed status 0x00000001
+[ 1149.468803] (\drivers\network\nwifi\msm.c:1379) NWIFI: roaming completed 0x00000000
+[ 1149.647929] (\base\services\dhcpcsvc\dhcp\adapter.c:172) There is no active configuration!
+[ 1149.934555] (\drivers\network\dd\vwifi\oid.c:622) VWIFI: OID_DOT11_DISCONNECT_REQUEST -> PENDING, scheduling disassociation
+[ 1149.997055] (\drivers\network\dd\vwifi\engine.c:811) VWIFI: disconnect -> DISASSOCIATION + link down
+[ 1149.997055] (\drivers\network\nwifi\msm.c:1299) NWIFI: disassociation reason 0x00000007
